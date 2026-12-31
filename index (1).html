@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23bf5f2b'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='white'%3ESH%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://siddhant981.github.io/Portfolio/">
+<meta name="theme-color" content="#09090b">
+<title>Siddhant Hirave — Computer Engineering Student</title>
+<meta name="description" content="Computer Engineering student exploring robotics, embedded systems, automation and autonomous systems through hands-on projects.">
+<meta property="og:title" content="Siddhant Hirave — Computer Engineering Student">
+<meta property="og:description" content="Computer Engineering student exploring robotics, embedded systems, automation and autonomous systems through hands-on projects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siddhant981.github.io/Portfolio/">
+<meta property="og:image" content="https://siddhant981.github.io/Portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Space+Grotesk:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Space+Grotesk:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+<script>
+document.documentElement.classList.add('js');
+try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<style>
+:root{
+  --bg:#09090b; --surface:#111113; --line:#232325; --ink:#ede9e0; --muted:#a09b92; --accent:#bf5f2b; --accent-2:#55d6cf; --accent-3:#a78bfa; --on-accent:#0e0600;
+  --serif:'Source Serif 4',Georgia,serif; --sans:'Space Grotesk',system-ui,sans-serif; --mono:'IBM Plex Mono',monospace;
+  /* type scale: 1.25 */
+  --t-1:.8rem; --t0:1rem; --t1:1.25rem; --t2:1.563rem; --t3:clamp(1.75rem,3.5vw,2.441rem); --t4:clamp(2.75rem,8vw,5.96rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark;
+}
+:root[data-theme="light"]{--bg:#f1eee8;--surface:#ffffff;--line:#d5cec2;--ink:#15120f;--muted:#4c4640;--accent:#a3461a;--accent-2:#0b6b64;--accent-3:#5b3bb5;--on-accent:#fff;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 var(--t0)/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;font-weight:500}
+h2{font-size:var(--t3);letter-spacing:-.02em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.span3{grid-column:span 3}.span4{grid-column:span 4}.span8{grid-column:span 8}.span12{grid-column:1/-1}
+
+.progress{position:fixed;inset:0 0 auto;height:2px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:30}
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:700;}
+.links{display:flex;gap:28px;list-style:none;font-size:.9rem}
+.links a{display:block;padding:8px 0;color:var(--muted);background:linear-gradient(var(--accent),var(--accent)) left bottom/0 2px no-repeat;transition:background-size .3s var(--ease),color .2s}
+.links a:hover,.links a.active{color:var(--ink);background-size:100% 2px}
+.tools{display:flex;gap:8px}
+.icon-btn{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;font:inherit}
+#menuBtn{display:none}
+
+.hero{position:relative}
+.stage{position:relative;height:calc(100vh - 64px);height:calc(100svh - 64px);min-height:520px;overflow:hidden}
+#maze{position:absolute;inset:0;width:100%;height:100%}
+.hero-copy{position:relative;height:100%;align-content:center;pointer-events:none}
+.hero-copy>div{grid-column:1/8;pointer-events:auto}
+h1{font-size:var(--t4);letter-spacing:-.04em;line-height:.98;font-weight:500}
+h1 span{display:block}
+.lede{font-size:var(--t1);color:var(--muted);max-width:32ch;margin:24px 0 32px;line-height:1.5}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:500 .9rem var(--sans);cursor:pointer;translate:var(--mx,0) var(--my,0);transition:translate .2s var(--ease),border-color .2s,scale .12s}
+.btn:hover{border-color:var(--accent)}
+.btn:active{scale:.96}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
+.hero-mail{margin-top:20px;color:var(--muted)}
+.hero-mail a{color:var(--ink);font-weight:600;margin-left:8px;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:5px;display:inline-block;padding:6px 0}
+.jump,.brand{white-space:nowrap}.jump{min-height:40px}
+@media(max-width:420px){.brand{font-size:.9rem;}.jump{padding:0 12px;font-size:.8rem}.nav .wrap{gap:8px}}
+.maze-note{position:absolute;right:20px;bottom:20px;display:flex;align-items:center;gap:16px;font-size:var(--t-1);color:var(--muted)}
+
+section{padding:112px 0;border-top:1px solid var(--line)}
+section h2{margin-bottom:48px}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;--x:50%;--y:50%;position:relative;transition:border-color .3s}
+.project:hover{border-color:color-mix(in srgb,var(--accent) 60%,var(--line))}
+.project::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(360px circle at var(--x) var(--y),color-mix(in srgb,var(--accent) 9%,transparent),transparent 70%);opacity:0;transition:opacity .3s}
+.project:hover::after{opacity:1}
+.wide{grid-column:1/-1}.half{grid-column:span 6}
+.project-inner{display:grid;height:100%}
+.wide .project-inner{grid-template-columns:7fr 5fr}
+.half .project-inner{grid-template-rows:auto 1fr}
+.project-body{padding:32px;display:flex;flex-direction:column;gap:14px}
+.half .project-vis{order:-1;height:220px;border-bottom:1px solid var(--line)}
+.wide .project-vis{border-left:1px solid var(--line)}
+.project-vis{display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink)}
+.project-vis svg{width:100%;height:100%;max-height:280px}
+.project-status,.project-kind{font-size:var(--t-1);color:var(--muted)}
+.project-status{order:3}
+.project h3{font-size:var(--t2);order:1}
+.project-kind{order:2;margin-top:-8px}
+.project-desc{order:4;max-width:62ch}
+.tag-row{order:5;display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:var(--t-1);padding:3px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.build-details,.project-detail{order:6;font-size:.9rem;color:var(--muted)}
+.project-detail strong,.build-detail-item strong{display:block;color:var(--ink);font-weight:600}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;color:var(--ink);font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:var(--t1);transition:rotate .3s var(--ease)}
+details[open]>summary::after{rotate:45deg}
+.build-detail-grid{display:grid;gap:14px;padding-bottom:8px}
+.project-link-row{order:7;margin-top:auto}
+.project-link-row a{color:var(--accent);font-weight:600;display:inline-block;padding:8px 0}
+.project-link-row a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.skill-col{border-top:2px solid var(--accent);padding-top:20px}
+.skill-col h3{font-size:var(--t0);margin-bottom:16px}
+.skill-list{list-style:none;color:var(--muted)}
+.skill-list li{padding:8px 0;border-bottom:1px solid var(--line)}
+.skill-project-link{display:block;font-size:var(--t-1);color:var(--accent)}
+
+.team-entry{display:grid;grid-template-columns:4fr 8fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.team-name{font-size:var(--t1);font-weight:600;}
+.team-role{display:block;font-size:var(--t-1);color:var(--accent);font-weight:400;}
+.team-responsibilities{list-style:none;color:var(--muted)}
+.team-responsibilities li+li{margin-top:8px}
+.events{margin-top:64px}
+.events h3{font-size:var(--t1);margin-bottom:12px}
+.events ul{list-style:none}
+.events li{border-bottom:1px solid var(--line);padding:4px 0}
+.events details p{color:var(--muted);font-size:.9rem;padding-bottom:8px}
+
+.about p{color:var(--muted);max-width:64ch;margin-bottom:16px}
+.about .about-lead{color:var(--ink);font-size:var(--t1);line-height:1.55}
+.edu{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:32px;align-items:center}
+.edu h3{font-size:var(--t2);margin-bottom:8px}
+.edu p{color:var(--muted)}
+.cgpa{font-size:var(--t4);font-weight:700;color:var(--accent);line-height:1;font-variant-numeric:tabular-nums}
+
+.contact-panel{padding:clamp(24px,5vw,64px);border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:20px;background:var(--surface);align-items:center}
+.contact-intro{grid-column:span 7}
+.contact-intro h2{font-size:var(--t3);margin-bottom:16px}
+.contact-intro p{color:var(--muted);max-width:48ch}
+.contact-list{grid-column:8 / -1}
+.contact-links{display:grid;gap:12px}
+.contact-card{display:flex;gap:14px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--bg);transition:border-color .2s,translate .25s var(--ease)}
+.contact-card:hover{border-color:var(--accent)}
+.contact-card-icon{width:24px;flex:none;color:var(--accent);font-weight:700;text-align:center}
+.contact-card-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7}
+.contact-card-icon .icon-github{fill:currentColor;stroke:none}
+.contact-card-copy{min-width:0;display:flex;flex-direction:column}
+.contact-card-label{font-size:var(--t-1);color:var(--muted)}
+.contact-card-value{overflow-wrap:anywhere;font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:var(--t-1);color:var(--muted)}
+
+.js .reveal{opacity:0;translate:0 24px;transition:opacity .7s var(--ease),translate .7s var(--ease),border-color .3s;transition-delay:calc(var(--i,0)*90ms)}
+.js .reveal.in{opacity:1;translate:0 0}
+
+@media(max-width:900px){
+  .links{display:none;position:absolute;inset:64px 0 auto;flex-direction:column;gap:0;padding:8px 20px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  #menuBtn{display:block}
+  .span3{grid-column:span 6}.span4,.span8,.half{grid-column:1/-1}
+  .wide .project-inner{grid-template-columns:1fr}
+  .wide .project-vis{border-left:0;border-top:1px solid var(--line);height:260px}
+  .team-entry{grid-template-columns:1fr}
+  .contact-intro,.contact-list{grid-column:1/-1}
+  .hero-copy{align-content:start;padding-top:32px}
+  .hero-copy>div{grid-column:1/-1}
+  .maze-note{left:20px;justify-content:space-between}
+}
+@media(max-width:560px){.span3{grid-column:1/-1}section{padding:72px 0}.project-body{padding:22px}.lede{margin:16px 0 20px;font-size:var(--t0)}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;translate:0}
+  .hero{height:auto}.stage{position:relative;top:0}
+}
+
+/* textures: dot grid, warm glow, fine grain */
+body{background-image:radial-gradient(circle at 0 0,color-mix(in srgb,var(--accent) 14%,transparent),transparent 45rem),radial-gradient(circle at 100% 60%,color-mix(in srgb,var(--accent-2) 7%,transparent),transparent 40rem),radial-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1.5px);background-size:100% 100%,100% 100%,26px 26px}
+.cv{margin-top:16px}
+.skill-project-link,.team-role{font-family:var(--mono);color:var(--accent-2)}
+.tag,.project-status{font-family:var(--mono)}
+
+.icon-btn{display:inline-grid;place-items:center}
+#menuBtn{display:none}@media(max-width:900px){#menuBtn{display:inline-grid}}
+#themeBtn svg{grid-area:1/1;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;transition:opacity .2s,transform .35s var(--ease)}
+:root[data-theme="dark"] #themeBtn .moon,:root[data-theme="light"] #themeBtn .sun{opacity:0;transform:rotate(90deg) scale(.5)}
+#themeBtn.squash{animation:squash .5s cubic-bezier(.2,1.45,.4,1)}
+@keyframes squash{24%{transform:scale(.75,1.2) rotate(-6deg)}52%{transform:scale(1.18,.84) rotate(5deg)}76%{transform:scale(.95,1.07)}}
+.contact-list>.phone{margin-top:12px}
+.pop{margin-top:4px;padding:14px 16px;border:1px solid color-mix(in srgb,var(--accent-3) 50%,var(--line));border-radius:12px;background:var(--bg)}
+.events details p.pop{margin-bottom:8px}
+summary::after{color:var(--accent-3)}
+.project-vis.has-photo{padding:0;overflow:hidden}
+.project-vis img{width:100%;height:100%;min-height:220px;object-fit:cover}
+h2::after{content:"";display:block;width:64px;height:3px;margin-top:14px;background:linear-gradient(90deg,var(--accent) 33%,var(--accent-2) 33% 66%,var(--accent-3) 66%)}
+.skill-col:nth-child(3n+2){border-top-color:var(--accent-2)}.skill-col:nth-child(3n){border-top-color:var(--accent-3)}
+.project:nth-child(3n+2):hover{border-color:var(--accent-2)}.project:nth-child(3n):hover{border-color:var(--accent-3)}
+.tag:hover{border-color:var(--accent-3);color:var(--ink)}
+.resumes{position:relative}
+.resumes summary.btn{justify-content:center;gap:10px}
+.resumes summary.btn::after{content:"▾";font-size:.8rem}
+.resumes[open] summary.btn::after{rotate:180deg}
+.resumes ul{position:absolute;top:100%;left:0;z-index:5;min-width:200px;list-style:none;padding:6px;box-shadow:0 16px 40px #0006}
+.resumes a{display:block;padding:10px 12px;border-radius:8px}
+.resumes a:hover{background:var(--surface);color:var(--accent)}
+.flow{list-style:none;width:100%;max-width:340px}
+.flow li{position:relative;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;background:var(--surface)}
+.flow li+li{margin-top:18px}
+.flow li+li::before{content:"↓";position:absolute;left:14px;top:-21px;color:var(--muted);font-size:.8rem}
+.flow li:nth-child(2){border-left-color:var(--accent-2)}.flow li:nth-child(3){border-left-color:var(--accent-3)}
+.flow b{display:block;font-size:.9rem}.flow span{display:block;font-size:var(--t-1);color:var(--muted)}
+.flow-title{font-size:var(--t-1);color:var(--muted);margin-bottom:10px}
+.wide .project-vis.how{height:auto;place-content:center}
+
+/* ===== motion layer: short, quiet, off for reduced motion ===== */
+/* logo */
+.brand{display:inline-flex;align-items:center;gap:10px}
+.logo{width:30px;height:30px;flex:none}
+@media(max-width:420px){.logo{display:none}}
+/* nav pill */
+@media(min-width:901px){
+  .links{position:relative;gap:4px}
+  .links a,.links a:hover,.links a.active{position:relative;z-index:1;padding:6px 12px;background:none}
+  .pill{position:absolute;top:0;bottom:0;left:0;right:100%;border-radius:99px;background:color-mix(in srgb,var(--accent) 18%,transparent);opacity:0;transition:left .28s var(--ease),right .28s var(--ease),opacity .2s}
+  .pill.fwd{transition-delay:.11s,0s,0s}.pill.back{transition-delay:0s,.11s,0s}
+}
+@media(max-width:900px){.pill{display:none}}
+/* seamless section blend */
+section{border-top:0;position:relative}
+section::before{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+/* scribble underline with clip reveal */
+h2::after{width:150px;height:12px;margin-top:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent-3));
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8C25 2 40 11 62 6S105 2 120 7s22 1 28-2' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8C25 2 40 11 62 6S105 2 120 7s22 1 28-2' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.js h2::after{clip-path:inset(0 100% 0 0);transition:clip-path .8s var(--ease) .25s}
+.js h2.in::after,.js .in h2::after{clip-path:inset(0)}
+/* animated edge on hover */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.project::before,.contact-panel::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;z-index:1;opacity:0;transition:opacity .3s;
+  background:conic-gradient(from var(--ang),transparent 0 60%,var(--accent),var(--accent-2),var(--accent-3),transparent);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.contact-panel{position:relative}
+.project:hover::before,.contact-panel:hover::before{opacity:1;animation:edge 4s linear infinite}
+@keyframes edge{to{--ang:360deg}}
+/* liquid build meter */
+.meter{order:3;display:flex;align-items:center;gap:10px;font:400 var(--t-1) var(--mono);color:var(--muted)}
+.tube{width:110px;height:10px;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--bg)}
+.tube i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent)) 0 0/60px 100%;transition:width 1.2s var(--ease) .3s}
+.in .tube i{width:var(--fill)}
+.in .tube i{animation:flow 2.4s linear 3}
+@keyframes flow{to{background-position:60px 0}}
+/* liquid copy */
+.copy{position:relative;overflow:hidden;isolation:isolate;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:500 var(--t-1) var(--sans);min-height:32px;min-width:72px;padding:0 12px;cursor:pointer}
+.copy::before{content:"";position:absolute;left:-25%;width:150%;height:200%;top:110%;border-radius:42%;background:var(--accent);z-index:-1;transition:top .16s ease-out,rotate .25s ease-out}
+.copy.done{color:var(--on-accent);border-color:var(--accent)}
+.copy.done::before{top:-40%;rotate:25deg}
+.hero-mail .copy{margin-left:10px}
+.copy-wrap{position:relative;display:grid}
+.copy-wrap .contact-card{padding-right:100px}
+.copy-wrap .copy{position:absolute;right:14px;top:50%;translate:0 -50%}
+@media(max-width:560px){.copy-wrap .contact-card{padding:16px 82px 16px 14px;gap:10px}.copy-wrap .copy{right:8px;min-width:66px}.copy-wrap .contact-card-value{font-size:.8rem}}
+.contact-list>.phone,.contact-links>.copy-wrap .phone{margin-top:0}
+/* skeleton while a real photo loads */
+.project-vis.loading{position:relative}
+.project-vis.loading::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--ink) 9%,transparent) 50%,transparent 70%) 0 0/200% 100%;animation:shimmer 1.2s linear infinite}
+@keyframes shimmer{from{background-position:150% 0}to{background-position:-50% 0}}
+.project-vis img{animation:dissolve .5s ease}
+@keyframes dissolve{from{opacity:0}}
+/* view transitions: theme wipe */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+:root.wiping::view-transition-old(root),:root.wiping::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@media(prefers-reduced-motion:reduce){.js h2::after{clip-path:none}.tube i{width:var(--fill)}}
+/* magnetic contact buttons */
+.contact-links>a,.copy-wrap{translate:var(--mx,0) var(--my,0);transition:translate .2s var(--ease),border-color .2s}
+/* about: stacking cards */
+.about{counter-reset:card}
+.about p{counter-increment:card;position:sticky;top:calc(88px + var(--n,0)*44px);background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:14px;padding:14px 24px 28px;margin-bottom:40px;min-height:190px;max-width:none;box-shadow:0 -10px 30px #0003}
+.about p::before{content:"0" counter(card);display:block;font:500 var(--t-1)/28px var(--mono);color:var(--accent-2);margin-bottom:8px}
+.about p:nth-child(2){--n:1;border-top-color:var(--accent-2)}.about p:nth-child(3){--n:2;border-top-color:var(--accent-3)}.about p:nth-child(4){--n:3}
+@media(max-height:640px),(max-width:560px){.about p{position:static;min-height:0;margin-bottom:16px}}
+/* language menu */
+.lang{position:relative}
+.lang>button{background:none;border:1px solid var(--line);border-radius:99px;color:var(--muted);font:inherit;padding:5px 12px;cursor:pointer;white-space:nowrap}
+#langList{position:absolute;right:0;top:calc(100% + 8px);width:180px;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px #0004;z-index:30}
+#langList:not([hidden]){animation:drop .18s ease-out}
+@keyframes drop{from{opacity:0;translate:0 -6px}}
+.lang #langList ul{list-style:none}
+.lang li button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:8px;color:var(--ink);font:inherit;padding:7px 10px;cursor:pointer}
+.lang li button:hover,.lang li button[aria-current="true"]{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+@media(max-width:900px){.lang{padding-top:8px}#langList{position:static;width:100%;box-shadow:none;margin-top:8px}#links{max-height:calc(100svh - 64px);overflow-y:auto}}
+@media(min-width:901px) and (max-width:1100px){.links{gap:0;font-size:.82rem}.links a,.links a:hover,.links a.active{padding:6px 7px}.jump{padding:0 10px;font-size:.8rem}.logo{display:none}.nav .wrap{gap:8px}}
+@media(min-width:901px){#about h2{position:sticky;top:96px;align-self:start}}
+:lang(hi) :is(h1,h2,h3),:lang(mr) :is(h1,h2,h3),:lang(ja) :is(h2,h3),:lang(zh) :is(h2,h3),:lang(ko) :is(h2,h3){letter-spacing:0;line-height:1.35}
+:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+/* light theme: depth comes from shadows, as it does from contrast in dark */
+:root[data-theme="light"] body{background-image:radial-gradient(circle at 0 0,color-mix(in srgb,var(--accent) 13%,transparent),transparent 42rem),radial-gradient(circle at 100% 55%,color-mix(in srgb,var(--accent-2) 10%,transparent),transparent 40rem),radial-gradient(color-mix(in srgb,var(--ink) 11%,transparent) 1px,transparent 1.5px)}
+:root[data-theme="light"] :is(.project,.contact-panel,.edu,.about p,.flow li){box-shadow:0 1px 2px #3b2a1a14,0 14px 34px -14px #3b2a1a38}
+:root[data-theme="light"] .project{transition:box-shadow .3s,translate .3s var(--ease),opacity .7s,border-color .3s}
+:root[data-theme="light"] .project:hover{translate:0 -3px;box-shadow:0 2px 4px #3b2a1a14,0 22px 44px -16px #3b2a1a4d}
+:root[data-theme="light"] .skill-col{background:var(--surface);border-radius:0 0 12px 12px;padding:20px 18px;box-shadow:0 12px 28px -16px #3b2a1a40}
+:root[data-theme="light"] :is(.btn:not(.primary),.tag,.contact-card){background:#fff}
+:root[data-theme="light"] .project-vis:not(.has-photo){background:linear-gradient(145deg,#f7f4ee,#ebe6dd)}
+:root[data-theme="light"] .project-vis svg [opacity]{opacity:.85}
+:root[data-theme="light"] .nav{background:#fff;box-shadow:0 1px 12px #3b2a1a12}
+.foot{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:8px}
+.foot a{display:inline-block;padding:10px 0}.foot a:hover{color:var(--accent)}
+.toast{position:fixed;left:50%;bottom:24px;translate:-50% 12px;z-index:50;max-width:calc(100% - 32px);width:max-content;padding:12px 18px;border:1px solid var(--accent);border-radius:10px;background:var(--surface);color:var(--ink);font-size:.9rem;opacity:0;visibility:hidden;transition:.2s}
+.toast.show{opacity:1;visibility:visible;translate:-50% 0}
+.btn,.icon-btn,summary,.copy,a{touch-action:manipulation}
+html{overflow-x:clip}
+@media(max-width:360px){.wrap{width:calc(100% - 24px)}.brand{font-size:.82rem}.nav .wrap{gap:6px}.tools{gap:5px}.jump{padding:0 8px;font-size:.75rem}.icon-btn{width:36px;height:36px}.hero-mail a{margin-left:4px;font-size:.85rem}.hero-mail .copy{margin-left:0}.maze-note{left:12px;right:12px;gap:8px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M14 11H9.500a2.500 2.500 0 0 0 0 5h2a2.500 2.500 0 0 1 0 5H7M18 11v10M25 11v10M18 16h7" fill="none" stroke="var(--on-accent)" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>Siddhant Hirave</a>
+    <ul class="links" id="links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li class="lang"><button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langList"><span id="langNow">🇬🇧 English</span></button>
+        <div id="langList" hidden><ul><li><button type="button" data-lang="en" data-name="🇬🇧 English"><span aria-hidden="true">🇬🇧</span><span lang="en">English</span></button></li><li><button type="button" data-lang="hi" data-name="🇮🇳 Hindi"><span aria-hidden="true">🇮🇳</span><span lang="en">Hindi</span></button></li><li><button type="button" data-lang="de" data-name="🇩🇪 German"><span aria-hidden="true">🇩🇪</span><span lang="en">German</span></button></li><li><button type="button" data-lang="ja" data-name="🇯🇵 Japanese"><span aria-hidden="true">🇯🇵</span><span lang="en">Japanese</span></button></li><li><button type="button" data-lang="fr" data-name="🇫🇷 French"><span aria-hidden="true">🇫🇷</span><span lang="en">French</span></button></li></ul></div></li>
+    </ul>
+    <div class="tools">
+      <a class="btn primary jump" href="#contact">Contact me</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 15A8.5 8.5 0 0 1 9 4a8.5 8.5 0 1 0 11 11Z"/></svg></button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero" id="hero">
+  <div class="stage">
+    <canvas id="maze" aria-hidden="true"></canvas>
+    <div class="wrap grid hero-copy">
+      <div>
+        <h1><span>Siddhant</span> <span>Hirave</span></h1>
+        <p class="lede">Second-year Computer Engineering student in Pune, building with robotics and embedded systems.</p>
+        <div class="row">
+          <a class="btn magnet" href="https://github.com/Siddhant981" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn magnet" href="https://www.linkedin.com/in/siddhant-hirave" target="_blank" rel="noopener">LinkedIn</a>
+          <details class="resumes">
+            <summary class="btn">Resume</summary>
+            <ul>
+              <li><a href="SH_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+              <li><a href="SH_European_CV.pdf" target="_blank" rel="noopener">European CV</a></li>
+            </ul>
+          </details>
+        </div>
+        <p class="hero-mail">Email <a href="mailto:codeblox.dev@gmail.com">codeblox.dev@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="maze-note"><span id="mazeState">Maze-search animation</span><button class="btn" id="newMaze" type="button">New maze</button></div>
+  </div>
+</header>
+
+<section id="projects"><div class="wrap">
+  <h2 class="reveal">Projects</h2>
+  <div class="grid">
+<article class="project reveal wide" style="--i:0">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status">Completed — Physical Robot</div>
+                <h3>Line Following Robot</h3>
+                <p class="project-kind">Robotics Club Project · Team of 8 · About 2 weeks</p>
+                <p class="project-desc">A physical line-following robot that converts reflected-light sensor readings into tracking error and differential motor control across straight paths, curves, and 90-degree turns.</p>
+                <div class="tag-row">
+                  <span class="tag">Arduino Nano</span>
+                  <span class="tag">QTR-8RC</span>
+                  <span class="tag">TB6612FNG</span>
+                  <span class="tag">DC Motors</span>
+                  <span class="tag">PD Control</span>
+                  <span class="tag">PWM</span>
+                </div>
+                <details class="build-details">
+                  <summary>Behind the build</summary>
+                  <div class="build-detail-grid">
+                    <div class="build-detail-item"><strong>Engineering problem</strong>Follow a line reliably while handling straight sections, curves, sharp turns, and temporary line loss.</div>
+                    <div class="build-detail-item"><strong>System architecture</strong>QTR sensor array → line position and tracking error → PD control → TB6612FNG → differential DC motor speed.</div>
+                    <div class="build-detail-item"><strong>My contribution</strong>Implemented line-following logic, sensor calibration, line-position and tracking-error calculation, PD control, and PWM differential motor adjustment.</div>
+                    <div class="build-detail-item"><strong>Challenges &amp; lessons</strong>Worked on 90-degree turns and line-loss recovery while tuning sensor thresholds and motor response through testing.</div>
+                  </div>
+                </details>
+                <div class="project-link-row">
+                  <a href="https://github.com/Siddhant981/arduino-line-follower-robot" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+              </div>
+              <div class="project-vis" aria-hidden="true">
+                <svg viewBox="0 0 160 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- sensor bar -->
+                  <rect x="20" y="10" width="120" height="20" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+                  <text x="80" y="23" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="currentColor" opacity="0.7">QTR-8RC</text>
+                  <line x1="40" y1="30" x2="40" y2="40" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <line x1="80" y1="30" x2="80" y2="40" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <line x1="120" y1="30" x2="120" y2="40" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <!-- Arduino Nano -->
+                  <rect x="40" y="40" width="80" height="36" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.5"/>
+                  <text x="80" y="60" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="currentColor" opacity="0.6">Arduino Nano</text>
+                  <!-- line to driver -->
+                  <line x1="80" y1="76" x2="80" y2="96" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <!-- Motor driver -->
+                  <rect x="40" y="96" width="80" height="30" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.5"/>
+                  <text x="80" y="114" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="currentColor" opacity="0.6">TB6612FNG</text>
+                  <!-- left motor -->
+                  <line x1="55" y1="126" x2="40" y2="146" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <rect x="20" y="146" width="38" height="22" rx="2" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <text x="39" y="160" text-anchor="middle" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.5">Motor L</text>
+                  <!-- right motor -->
+                  <line x1="105" y1="126" x2="120" y2="146" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <rect x="102" y="146" width="38" height="22" rx="2" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <text x="121" y="160" text-anchor="middle" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.5">Motor R</text>
+                  <!-- wheels -->
+                  <rect x="20" y="174" width="38" height="10" rx="1" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <rect x="102" y="174" width="38" height="10" rx="1" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <text x="39" y="182" text-anchor="middle" font-family="IBM Plex Mono" font-size="5.5" fill="currentColor" opacity="0.4">200 RPM</text>
+                  <text x="121" y="182" text-anchor="middle" font-family="IBM Plex Mono" font-size="5.5" fill="currentColor" opacity="0.4">200 RPM</text>
+                  <!-- battery label -->
+                  <text x="80" y="205" text-anchor="middle" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.5">7.4V battery</text>
+                  <line x1="60" y1="200" x2="100" y2="200" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+<article class="project reveal wide" style="--i:0">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status">Completed — Physical Robot</div>
+                <h3>Meshmerize — Maze Solving Robot</h3>
+                <p class="project-kind">Physical maze-navigation project</p>
+                <p class="project-desc">A physical maze-solving robot that interprets sensor data at junctions and dead ends, records its route, and uses navigation logic to complete a maze run.</p>
+                <div class="tag-row">
+                  <span class="tag">Arduino Nano</span>
+                  <span class="tag">16-channel Sensor Array</span>
+                  <span class="tag">TB6612FNG</span>
+                  <span class="tag">DC Motors</span>
+                  <span class="tag">EEPROM</span>
+                </div>
+                <details class="build-details">
+                  <summary>Behind the build</summary>
+                  <div class="build-detail-grid">
+                    <div class="build-detail-item"><strong>Engineering problem</strong>Navigate unknown maze junctions, detect dead ends, reverse direction where necessary, and reach the end through repeated decisions.</div>
+                    <div class="build-detail-item"><strong>System architecture</strong>16-channel sensor array through a multiplexer → junction and dead-end detection → turn decisions → EEPROM path recording and optimization.</div>
+                    <div class="build-detail-item"><strong>My contribution</strong>My work included reading 16 sensors through a multiplexer using four select lines and one analog input, junction and dead-end detection, U-turn handling, EEPROM path recording, and debugging through a full maze run. DFS/BFS-based graph-traversal logic was developed and debugged with guidance.</div>
+                    <div class="build-detail-item"><strong>Challenges &amp; lessons</strong>Worked through path decisions, 180-degree reversals, route optimization, sensor behavior, and debugging until the robot completed a full run.</div>
+                  </div>
+                </details>
+              </div>
+              <div class="project-vis how"><p class="flow-title">How the robot makes a decision</p><ol class="flow"><li><b>Read the line</b><span>16 sensors, 4 select lines, 1 analog input</span></li><li><b>Detect the junction</b><span>Junctions and dead ends, with U-turns</span></li><li><b>Record the path</b><span>Saved in EEPROM, then optimized</span></li></ol></div>
+            </div>
+          </article>
+
+<article class="project reveal half" style="--i:0">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status ongoing">In Development — Virtual Project</div>
+                <h3>Robotics Spider</h3>
+                <p class="project-kind">Concept and virtual prototype</p>
+                <p class="project-desc">An in-development virtual spider robot with a defined concept and system architecture, initial Tinkercad design, Arduino control code, and project documentation.</p>
+                <div class="tag-row">
+                  <span class="tag">Concept Research</span>
+                  <span class="tag">Architecture Planning</span>
+                  <span class="tag">Tinkercad</span>
+                  <span class="tag">Arduino Control Code</span>
+                  <span class="tag">Project Documentation</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Current status</strong>
+                  The concept, system architecture, initial Tinkercad design, Arduino control code, and project documentation are in place. Webots modeling, simulation, and testing remain pending.
+                </div>
+              </div>
+              <div class="project-vis" aria-hidden="true">
+                <svg viewBox="0 0 160 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="58" y="48" width="44" height="34" rx="5" stroke="currentColor" stroke-width="1.2" opacity=".5"/>
+                  <circle cx="80" cy="65" r="4" fill="var(--accent)" opacity=".7"/>
+                  <path d="M58 58L28 42M58 72L28 88M102 58L132 42M102 72L132 88M58 82L42 112M102 82L118 112" stroke="currentColor" stroke-width="1.2" opacity=".45"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+<article class="project reveal half" style="--i:1">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status simulation">Completed — Tinkercad Simulation</div>
+                <h3>Arduino Ultrasonic Radar</h3>
+                <p class="project-kind">Servo and ultrasonic scanning simulation</p>
+                <p class="project-desc">A Tinkercad simulation using a servo-mounted ultrasonic sensor to scan approximately 180 degrees, measure distance, and produce serial output for radar-style visualization.</p>
+                <div class="tag-row">
+                  <span class="tag">Arduino</span>
+                  <span class="tag">Ultrasonic sensor</span>
+                  <span class="tag">Servo motor</span>
+                  <span class="tag">C++</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Skills demonstrated</strong>
+                  Arduino programming · Distance sensing · Servo control · Object detection · Hardware/software integration
+                </div>
+                <div class="project-link-row">
+                  <a href="https://github.com/Siddhant981/arduino-ultrasonic-radar" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+              </div>
+              <div class="project-vis" aria-hidden="true">
+                <svg viewBox="0 0 160 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- arc segments 0°–180° -->
+                  <path d="M80 110 A60 60 0 0 1 140 110" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <path d="M80 110 A45 45 0 0 1 125 110" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <path d="M80 110 A30 30 0 0 1 110 110" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <!-- outer full arc -->
+                  <path d="M20 110 A60 60 0 0 1 140 110" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <!-- radial lines -->
+                  <line x1="80" y1="110" x2="20" y2="110"  stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <line x1="80" y1="110" x2="80" y2="50"   stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <line x1="80" y1="110" x2="140" y2="110" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+                  <line x1="80" y1="110" x2="38" y2="68"   stroke="currentColor" stroke-width=".8" opacity=".15"/>
+                  <line x1="80" y1="110" x2="122" y2="68"  stroke="currentColor" stroke-width=".8" opacity=".15"/>
+                  <!-- sweep line -->
+                  <line x1="80" y1="110" x2="122" y2="68" stroke="var(--accent-2)" stroke-width="1.5" opacity=".8"/>
+                  <!-- detected object dot -->
+                  <circle cx="118" cy="71" r="4" fill="var(--accent-2)" opacity=".7"/>
+                  <!-- servo base -->
+                  <rect x="68" y="106" width="24" height="14" rx="2" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                  <text x="80" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.5">servo</text>
+                  <!-- labels -->
+                  <text x="10" y="125" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.4">0°</text>
+                  <text x="74" y="44" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.4">90°</text>
+                  <text x="133" y="125" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.4">180°</text>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+<article class="project reveal half" style="--i:0">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status simulation">Completed — Tinkercad Simulation</div>
+                <h3>Ultrasonic Obstacle Detection</h3>
+                <p class="project-kind">Arduino decision-making simulation</p>
+                <p class="project-desc">A Tinkercad-tested Arduino simulation that detects obstacles in front, left, and right directions and applies basic decision-making logic.</p>
+                <div class="tag-row">
+                  <span class="tag">Arduino</span>
+                  <span class="tag">C++</span>
+                  <span class="tag">Ultrasonic sensor</span>
+                  <span class="tag">Tinkercad</span>
+                  <span class="tag">Arduino IDE</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Work completed</strong>
+                  Wrote the Arduino code · Implemented ultrasonic sensing · Front/left/right detection logic · Decision-making logic · Tested in Tinkercad · Refined code based on simulation behavior
+                </div>
+                <div class="project-link-row">
+                  <a href="https://github.com/Siddhant981/ultrasonic-obstacle-detection-system" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+              </div>
+              <div class="project-vis" aria-hidden="true">
+                <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- robot body -->
+                  <rect x="50" y="60" width="60" height="50" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.4"/>
+                  <text x="80" y="89" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="currentColor" opacity="0.5">Arduino</text>
+                  <!-- front sensor -->
+                  <line x1="80" y1="60" x2="80" y2="28" stroke="var(--accent)" stroke-width="1.2" opacity="0.6"/>
+                  <path d="M62 22 Q80 14 98 22" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".4"/>
+                  <path d="M68 26 Q80 20 92 26" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".2"/>
+                  <text x="80" y="12" text-anchor="middle" font-family="IBM Plex Mono" font-size="6" fill="var(--accent)" opacity="0.7">FRONT</text>
+                  <!-- left sensor -->
+                  <line x1="50" y1="85" x2="20" y2="85" stroke="var(--accent)" stroke-width="1.2" opacity="0.5"/>
+                  <path d="M24 70 Q12 85 24 100" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".3"/>
+                  <path d="M20 76 Q11 85 20 94" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".15"/>
+                  <text x="6" y="88" text-anchor="middle" font-family="IBM Plex Mono" font-size="5.5" fill="var(--accent)" opacity="0.6">L</text>
+                  <!-- right sensor -->
+                  <line x1="110" y1="85" x2="140" y2="85" stroke="var(--accent)" stroke-width="1.2" opacity="0.5"/>
+                  <path d="M136 70 Q148 85 136 100" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".3"/>
+                  <path d="M140 76 Q149 85 140 94" stroke="var(--accent)" stroke-width="1" fill="none" opacity=".15"/>
+                  <text x="154" y="88" text-anchor="middle" font-family="IBM Plex Mono" font-size="5.5" fill="var(--accent)" opacity="0.6">R</text>
+                  <!-- decision label -->
+                  <text x="80" y="125" text-anchor="middle" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.4">decision logic</text>
+                  <text x="80" y="136" text-anchor="middle" font-family="IBM Plex Mono" font-size="6" fill="currentColor" opacity="0.3">Tinkercad sim</text>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+<article class="project reveal half" style="--i:1">
+            <div class="project-inner">
+              <div class="project-body">
+                <div class="project-status">Completed — Software Project</div>
+                <h3>Python Todo List</h3>
+                <p class="project-kind">Individual Software Project</p>
+                <p class="project-desc">A command-line task manager written in Python with persistent .txt file storage. Supports adding, editing, deleting and searching tasks, with saved tasks reloaded automatically on start.</p>
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">File I/O</span>
+                  <span class="tag">CLI</span>
+                </div>
+                <div class="project-detail">
+                  <strong>Concepts demonstrated</strong>
+                  Functions · Loops · Conditional logic · File read/write · Menu-driven program structure
+                </div>
+                <div class="project-link-row">
+                  <a href="https://github.com/Siddhant981/todo-list-python" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+              </div>
+              <div class="project-vis" aria-hidden="true">
+                <svg viewBox="0 0 160 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="10" y="10" width="140" height="120" rx="3" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+                  <!-- title bar -->
+                  <rect x="10" y="10" width="140" height="18" rx="3" fill="currentColor" opacity="0.1"/>
+                  <circle cx="23" cy="19" r="3" fill="currentColor" opacity="0.2"/>
+                  <circle cx="33" cy="19" r="3" fill="currentColor" opacity="0.2"/>
+                  <circle cx="43" cy="19" r="3" fill="currentColor" opacity="0.2"/>
+                  <!-- content lines -->
+                  <text x="20" y="44" font-family="IBM Plex Mono" font-size="6.5" fill="var(--accent)" opacity="0.7">$ python todo.py</text>
+                  <text x="20" y="57" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.4">1. Add task</text>
+                  <text x="20" y="68" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.4">2. Edit task</text>
+                  <text x="20" y="79" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.4">3. Delete task</text>
+                  <text x="20" y="90" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.4">4. Search tasks</text>
+                  <text x="20" y="101" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.4">5. Save &amp; exit</text>
+                  <text x="20" y="116" font-family="IBM Plex Mono" font-size="6.5" fill="currentColor" opacity="0.5">Choose: <tspan fill="var(--accent)" opacity="0.7">_</tspan></text>
+                </svg>
+              </div>
+            </div>
+          </article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="reveal">Engineering skills</h2>
+  <div class="grid">
+
+          <div class="skill-col span3 reveal" style="--i:0">
+            <div class="skill-card-header">
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li>C</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>Arduino Programming</li>
+            </ul>
+          </div>
+          <div class="skill-col span3 reveal" style="--i:1">
+            <div class="skill-card-header">
+              <h3>Embedded &amp; Hardware</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li>Arduino Nano</li>
+              <li>QTR/IR Sensors</li>
+              <li>Ultrasonic Sensors</li>
+              <li>DC and Servo Motors</li>
+              <li>TB6612FNG and L298N Motor Drivers</li>
+              <li>PWM Motor Control</li>
+              <li>
+                QTR-8RC
+                <span class="skill-project-link">Used in Line Following Robot</span>
+              </li>
+              <li>
+                Sensor Calibration
+                <span class="skill-project-link">Used in Line Following Robot</span>
+              </li>
+              <li>Debugging</li>
+            </ul>
+          </div>
+          <div class="skill-col span3 reveal" style="--i:2">
+            <div class="skill-card-header">
+              <h3>Robotics &amp; Navigation</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li>
+                PD Control
+                <span class="skill-project-link">Used in Line Following Robot</span>
+              </li>
+              <li>
+                BFS / DFS
+                <span class="skill-project-link">Meshmerize, guided algorithm work</span>
+              </li>
+              <li>
+                Junction Detection
+                <span class="skill-project-link">Used in Meshmerize</span>
+              </li>
+              <li>
+                Maze Navigation
+                <span class="skill-project-link">Used in Meshmerize</span>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-col span3 reveal" style="--i:3">
+            <div class="skill-card-header">
+              <h3>Development Tools</h3>
+            </div>
+            <ul class="skill-list" role="list">
+              <li>Arduino IDE</li>
+              <li>VS Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Tinkercad</li>
+            </ul>
+          </div>
+        
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <h2 class="reveal">Team work</h2>
+  <div class="reveal"><div class="team-list">
+          <div class="team-entry">
+            <div class="team-name">
+              Team Robotics, SKNCOE
+              <span class="team-role">Automation Team Member · Club of 100+ members</span>
+            </div>
+            <ul class="team-responsibilities" role="list">
+              <li>Researched and evaluated components for robotics projects.</li>
+              <li>Contributed to project testing, troubleshooting, and technical discussions.</li>
+              <li>Supported junior members and helped organize technical activities.</li>
+            </ul>
+          </div>
+          <div class="team-entry">
+            <div class="team-name">
+              ThetaShift — Spherical Robot
+              <span class="team-role">Former Team Lead · Competition Project Completed</span>
+            </div>
+            <ul class="team-responsibilities" role="list">
+              <li>Coordinated progress across departments and supported robot discussions, presentations, and building.</li>
+            </ul>
+          </div>
+        </div>
+  <div class="events reveal"><h3>Technical events and lectures</h3><ul><li><details><summary>Accelerating Motor Control Development with FreeMASTER and MCAT on NXP MCX</summary><p class="engagement-attribution">Organizer: NXP</p>
+            <p class="engagement-category">Embedded Systems · Motor Control</p>
+            <p class="engagement-description">Attended a technical session exploring motor-control development workflows and tools.</p></details></li><li><details><summary>Microrobotics in Biomedicine</summary><p class="engagement-attribution">Speaker: Prof. Dr. Berna Özkale Edelmann · TUM Microrobotic Bioengineering Lab</p>
+            <p class="engagement-category">Research Lecture · Microrobotics</p>
+            <p class="engagement-description">Attended a research lecture exploring microrobotics and its applications in biomedicine.</p></details></li><li><details><summary>Advancing Railway Innovation</summary><p class="engagement-attribution">Organizer: International Union of Railways (UIC)</p>
+            <p class="engagement-category">Computer Vision · Deep Learning · Railway Monitoring</p>
+            <p class="engagement-description">Attended a technical webinar covering computer vision and deep learning applications in railway track monitoring and railway operations.</p></details></li><li><details><summary>ROS 2 Webinar</summary><p class="engagement-category">Robotics Middleware · Autonomous Navigation</p>
+            <p class="engagement-description">Introductory exposure to ROS 2 nodes, topics, actions, LiDAR, SLAM, Nav2 and Gazebo.</p></details></li><li><details><summary>IIT Bombay Techfest &amp; TechConnect</summary><p class="engagement-category">Robotics Events · Competitions</p>
+            <p class="engagement-description">Attended both events and participated in robotics competitions, including Meshmerize, Line Follower and ThetaShift at Techfest, and competition activities at TechConnect.</p></details></li></ul></div>
+</div></section>
+
+<section id="about"><div class="wrap grid">
+  <h2 class="span4 reveal">I learn engineering by building, testing, and improving.</h2>
+  <div class="span8 about reveal" style="--i:1">
+    <p class="about-lead">I'm Siddhant, a Computer Engineering student at SKNCOE, Pune, focused on Robotics and Autonomous Systems.</p>
+    <p>My interest lies in understanding how software interacts with physical systems — from sensor readings and motor control to navigation and autonomous decision-making.</p>
+    <p>Through hands-on robotics projects, I've worked on line-following control, maze-solving logic, sensor integration, and embedded programming.</p>
+    <p>I believe engineering is not just about making something work. It's about understanding why it works, identifying where it fails, and making it better.</p>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2 class="reveal">Education</h2>
+  <div class="grid edu reveal">
+    <div class="span8">
+      <h3>B.E. Computer Engineering</h3>
+      <p>Smt. Kashibai Navale College of Engineering (SKNCOE), Pune</p>
+      <p>Savitribai Phule Pune University (SPPU)</p>
+      <p>Second year, expected to finish in 2029</p>
+    </div>
+    <div class="span4"><div class="cgpa">8.80</div><p>First-year CGPA out of 10</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="grid contact-panel reveal">
+    <div class="contact-intro">
+      <h2>Let's connect</h2>
+      <p>I'm interested in robotics, embedded systems, autonomous technologies and engineering opportunities. Feel free to reach out for technical discussions, collaboration and relevant opportunities.</p>
+    </div>
+    <div class="contact-list"><div class="contact-links">
+          <a href="mailto:codeblox.dev@gmail.com" class="contact-card">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            </span>
+            <span class="contact-card-copy">
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">codeblox.dev@gmail.com</span>
+            </span>
+            
+          </a>
+          <a href="https://github.com/Siddhant981" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card-icon" aria-hidden="true">
+              <svg class="icon-github" viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.75-1.32-3.75-1.32-.51-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.69 2.26 3.26 1.61.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.5.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+            </span>
+            <span class="contact-card-copy">
+              <span class="contact-card-label">GitHub</span>
+              <span class="contact-card-value">github.com/Siddhant981</span>
+            </span>
+            
+          </a>
+          <a href="https://www.linkedin.com/in/siddhant-hirave" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card-icon" aria-hidden="true">in</span>
+            <span class="contact-card-copy">
+              <span class="contact-card-label">LinkedIn</span>
+              <span class="contact-card-value">linkedin.com/in/siddhant-hirave</span>
+            </span>
+            
+          </a>
+        <a class="contact-card phone" href="tel:+919356728673"><span class="contact-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg></span><span class="contact-card-copy"><span class="contact-card-label">Phone</span><span class="contact-card-value">+91 93567 28673</span></span></a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Siddhant Hirave</div>
+<nav class="wrap foot" aria-label="Footer"><a href="mailto:codeblox.dev@gmail.com">Email</a><a href="tel:+919356728673">Phone</a><a href="https://github.com/Siddhant981" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/siddhant-hirave" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#top">Back to top ↑</a></nav></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+const root=document.documentElement;
+/* language switch: swaps visible text; tech names stay in English */
+const LANGS=['en','hi','de','ja','fr'],T={"Projects":["प्रोजेक्ट","Projekte","プロジェクト","Projets"],"Skills":["कौशल","Kenntnisse","スキル","Compétences"],"Team":["टीम","Team","チーム","Équipe"],"About":["परिचय","Über mich","自己紹介","À propos"],"Education":["शिक्षा","Ausbildung","学歴","Formation"],"Contact me":["संपर्क करें","Kontakt","お問い合わせ","Me contacter"],"Second-year Computer Engineering student in Pune, building with robotics and embedded systems.":["पुणे में कंप्यूटर इंजीनियरिंग के दूसरे वर्ष का छात्र, रोबोटिक्स और एम्बेडेड सिस्टम पर काम करता हूँ।","Informatikingenieur-Student im zweiten Jahr in Pune. Ich baue Projekte mit Robotik und eingebetteten Systemen.","プネーのコンピュータ工学科2年生です。ロボティクスと組み込みシステムの開発に取り組んでいます。","Étudiant en deuxième année de génie informatique à Pune, je construis des projets en robotique et systèmes embarqués."],"Resume":["रिज़्यूमे","Lebenslauf","履歴書","CV"],"European CV":["यूरोपीय CV","Europäischer Lebenslauf","欧州式CV","CV européen"],"Email":["ईमेल","E-Mail","メール","E-mail"],"Copy":["कॉपी करें","Kopieren","コピー","Copier"],"Copied":["कॉपी हो गया","Kopiert","コピー完了","Copié"],"Failed":["कॉपी नहीं हुआ","Fehlgeschlagen","失敗","Échec"],"Exploring (DFS)":["खोज जारी (DFS)","Erkundung (DFS)","探索中 (DFS)","Exploration (DFS)"],"Following the shortest path (BFS)":["सबसे छोटे रास्ते पर (BFS)","Kürzester Weg (BFS)","最短経路を走行中 (BFS)","Chemin le plus court (BFS)"],"Shortest path through a sample maze":["नमूना भूलभुलैया का सबसे छोटा रास्ता","Kürzester Weg durch ein Beispiellabyrinth","サンプル迷路の最短経路","Plus court chemin d’un labyrinthe exemple"],"New maze":["नई भूलभुलैया","Neues Labyrinth","新しい迷路","Nouveau labyrinthe"],"Completed — Physical Robot":["पूर्ण — वास्तविक रोबोट","Abgeschlossen — physischer Roboter","完成 — 実機ロボット","Terminé — robot physique"],"Line Following Robot":["लाइन फ़ॉलोइंग रोबोट","Linienfolger-Roboter","ライントレースロボット","Robot suiveur de ligne"],"Robotics Club Project · Team of 8 · About 2 weeks":["रोबोटिक्स क्लब प्रोजेक्ट · 8 लोगों की टीम · लगभग 2 सप्ताह","Projekt im Robotikclub · 8er-Team · etwa 2 Wochen","ロボティクスクラブのプロジェクト · 8人チーム · 約2週間","Projet du club de robotique · équipe de 8 · environ 2 semaines"],"Build complete":["निर्माण पूरा","Aufbau abgeschlossen","製作完了","Construction terminée"],"A physical line-following robot that converts reflected-light sensor readings into tracking error and differential motor control across straight paths, curves, and 90-degree turns.":["एक वास्तविक लाइन-फ़ॉलोइंग रोबोट जो परावर्तित प्रकाश की सेंसर रीडिंग को ट्रैकिंग एरर और डिफरेंशियल मोटर कंट्रोल में बदलता है, सीधे रास्तों, मोड़ों और 90 डिग्री के घुमावों पर।","Ein physischer Linienfolger, der Reflexionssensor-Messwerte in Spurabweichung und Differentialantrieb umsetzt – auf Geraden, in Kurven und bei 90-Grad-Abbiegungen.","反射光センサーの値を追従誤差と左右モーターの差動制御に変換し、直線、カーブ、90度の曲がり角を走る実機のライントレースロボットです。","Un robot suiveur de ligne qui transforme les mesures de lumière réfléchie en erreur de suivi et en commande différentielle des moteurs, sur lignes droites, courbes et virages à 90 degrés."],"Behind the build":["निर्माण की कहानी","Hinter dem Projekt","製作の裏側","Les coulisses du projet"],"Engineering problem":["इंजीनियरिंग समस्या","Technisches Problem","技術的な課題","Problème technique"],"Follow a line reliably while handling straight sections, curves, sharp turns, and temporary line loss.":["सीधे हिस्सों, मोड़ों, तीखे घुमावों और थोड़ी देर के लिए लाइन खोने को संभालते हुए भरोसे से लाइन पर चलना।","Einer Linie zuverlässig folgen – über Geraden, Kurven, enge Abbiegungen und bei kurzzeitigem Linienverlust.","直線、カーブ、急な曲がり角、一時的なラインの見失いに対応しながら、安定してラインを追従すること。","Suivre une ligne de façon fiable : sections droites, courbes, virages serrés et pertes de ligne temporaires."],"System architecture":["सिस्टम आर्किटेक्चर","Systemarchitektur","システム構成","Architecture du système"],"QTR sensor array → line position and tracking error → PD control → TB6612FNG → differential DC motor speed.":["QTR सेंसर ऐरे → लाइन की स्थिति और ट्रैकिंग एरर → PD कंट्रोल → TB6612FNG → DC मोटरों की अलग-अलग गति।","QTR-Sensorleiste → Linienposition und Spurabweichung → PD-Regler → TB6612FNG → differenzielle Drehzahl der DC-Motoren.","QTRセンサーアレイ → ライン位置と追従誤差 → PD制御 → TB6612FNG → DCモーターの差動速度。","Barrette de capteurs QTR → position de la ligne et erreur de suivi → commande PD → TB6612FNG → vitesse différentielle des moteurs CC."],"My contribution":["मेरा योगदान","Mein Beitrag","担当内容","Ma contribution"],"Implemented line-following logic, sensor calibration, line-position and tracking-error calculation, PD control, and PWM differential motor adjustment.":["लाइन-फ़ॉलोइंग लॉजिक, सेंसर कैलिब्रेशन, लाइन की स्थिति और ट्रैकिंग एरर की गणना, PD कंट्रोल और PWM से मोटर समायोजन लागू किया।","Umsetzung der Linienfolge-Logik, Sensorkalibrierung, Berechnung von Linienposition und Abweichung, PD-Regelung und PWM-Motoranpassung.","ライントレースのロジック、センサー校正、ライン位置と追従誤差の計算、PD制御、PWMによるモーターの差動調整を実装しました。","Logique de suivi de ligne, étalonnage des capteurs, calcul de la position et de l’erreur, commande PD et réglage différentiel des moteurs par PWM."],"Challenges & lessons":["चुनौतियाँ और सीख","Herausforderungen und Erkenntnisse","苦労と学び","Difficultés et enseignements"],"Worked on 90-degree turns and line-loss recovery while tuning sensor thresholds and motor response through testing.":["परीक्षण से सेंसर थ्रेशहोल्ड और मोटर रिस्पॉन्स ट्यून करते हुए 90 डिग्री के घुमाव और खोई लाइन वापस पाने पर काम किया।","Arbeit an 90-Grad-Abbiegungen und Linienwiederfindung, mit Abstimmung von Sensorschwellen und Motorverhalten durch Tests.","テストを重ねてセンサーのしきい値とモーター応答を調整しながら、90度の曲がり角とライン復帰に取り組みました。","Travail sur les virages à 90 degrés et la récupération de ligne, avec réglage des seuils des capteurs et des moteurs par essais."],"View on GitHub":["GitHub पर देखें","Auf GitHub ansehen","GitHubで見る","Voir sur GitHub"],"Meshmerize — Maze Solving Robot":["Meshmerize — भूलभुलैया सुलझाने वाला रोबोट","Meshmerize — Labyrinth-Roboter","Meshmerize — 迷路探索ロボット","Meshmerize — robot de labyrinthe"],"Physical maze-navigation project":["वास्तविक भूलभुलैया नेविगेशन प्रोजेक्ट","Physisches Projekt zur Labyrinth-Navigation","実機による迷路走行プロジェクト","Projet physique de navigation en labyrinthe"],"A physical maze-solving robot that interprets sensor data at junctions and dead ends, records its route, and uses navigation logic to complete a maze run.":["एक वास्तविक रोबोट जो जंक्शन और बंद रास्तों पर सेंसर डेटा समझता है, अपना रास्ता दर्ज करता है और नेविगेशन लॉजिक से भूलभुलैया पूरी करता है।","Ein physischer Roboter, der an Kreuzungen und Sackgassen Sensordaten auswertet, seinen Weg speichert und mit Navigationslogik das Labyrinth löst.","分岐点や行き止まりでセンサーの値を判断し、経路を記録して、ナビゲーションロジックで迷路を走破する実機ロボットです。","Un robot qui interprète les capteurs aux intersections et impasses, enregistre son parcours et termine le labyrinthe grâce à sa logique de navigation."],"16-channel Sensor Array":["16-चैनल सेंसर ऐरे","16-Kanal-Sensorleiste","16チャンネルセンサーアレイ","Barrette de 16 capteurs"],"Navigate unknown maze junctions, detect dead ends, reverse direction where necessary, and reach the end through repeated decisions.":["अनजान जंक्शन पार करना, बंद रास्ते पहचानना, ज़रूरत पर वापस मुड़ना और बार-बार निर्णय लेकर अंत तक पहुँचना।","Unbekannte Kreuzungen befahren, Sackgassen erkennen, bei Bedarf umkehren und durch wiederholte Entscheidungen das Ziel erreichen.","未知の分岐点を進み、行き止まりを検出し、必要に応じて引き返し、判断を繰り返してゴールに到達すること。","Franchir des intersections inconnues, détecter les impasses, faire demi-tour si nécessaire et atteindre l’arrivée par décisions successives."],"16-channel sensor array through a multiplexer → junction and dead-end detection → turn decisions → EEPROM path recording and optimization.":["मल्टीप्लेक्सर से 16-चैनल सेंसर ऐरे → जंक्शन और बंद रास्ते की पहचान → मोड़ का निर्णय → EEPROM में रास्ता दर्ज करना और सुधारना।","16-Kanal-Sensorleiste über Multiplexer → Erkennung von Kreuzungen und Sackgassen → Abbiegeentscheidung → Speicherung und Optimierung des Wegs im EEPROM.","マルチプレクサ経由の16チャンネルセンサー → 分岐点と行き止まりの検出 → 旋回の判断 → EEPROMへの経路記録と最適化。","16 capteurs via un multiplexeur → détection des intersections et impasses → choix du virage → enregistrement et optimisation du parcours en EEPROM."],"My work included reading 16 sensors through a multiplexer using four select lines and one analog input, junction and dead-end detection, U-turn handling, EEPROM path recording, and debugging through a full maze run. DFS/BFS-based graph-traversal logic was developed and debugged with guidance.":["मेरे काम में चार सिलेक्ट लाइन और एक एनालॉग इनपुट से मल्टीप्लेक्सर द्वारा 16 सेंसर पढ़ना, जंक्शन और बंद रास्ते पहचानना, यू-टर्न, EEPROM में रास्ता दर्ज करना और पूरी दौड़ तक डिबगिंग शामिल था। DFS/BFS आधारित ग्राफ़-ट्रैवर्सल लॉजिक मार्गदर्शन के साथ बनाया और डिबग किया गया।","Meine Arbeit: Auslesen von 16 Sensoren über einen Multiplexer mit vier Auswahlleitungen und einem Analogeingang, Erkennung von Kreuzungen und Sackgassen, Wenden, Speichern des Wegs im EEPROM und Debugging über einen vollständigen Lauf. Die DFS/BFS-Logik wurde unter Anleitung entwickelt und getestet.","4本の選択線と1つのアナログ入力でマルチプレクサから16個のセンサーを読み取り、分岐点と行き止まりの検出、Uターン処理、EEPROMへの経路記録、完走までのデバッグを担当しました。DFS/BFSによるグラフ探索ロジックは指導を受けながら開発とデバッグを行いました。","J’ai réalisé la lecture de 16 capteurs via un multiplexeur (quatre lignes de sélection, une entrée analogique), la détection des intersections et impasses, les demi-tours, l’enregistrement en EEPROM et le débogage sur un parcours complet. La logique de parcours DFS/BFS a été développée et déboguée avec un accompagnement."],"Worked through path decisions, 180-degree reversals, route optimization, sensor behavior, and debugging until the robot completed a full run.":["रास्ते के निर्णय, 180 डिग्री मोड़, रूट सुधार, सेंसर व्यवहार और डिबगिंग पर तब तक काम किया जब तक रोबोट ने पूरी दौड़ पूरी नहीं की।","Arbeit an Wegentscheidungen, 180-Grad-Wenden, Routenoptimierung, Sensorverhalten und Debugging bis zum vollständigen Lauf.","経路の判断、180度の反転、ルート最適化、センサーの挙動に取り組み、完走できるまでデバッグを続けました。","Travail sur les choix de chemin, les demi-tours, l’optimisation du parcours, les capteurs et le débogage jusqu’à un parcours complet."],"How the robot makes a decision":["रोबोट निर्णय कैसे लेता है","So entscheidet der Roboter","ロボットの判断の流れ","Comment le robot décide"],"Read the line":["लाइन पढ़ना","Linie lesen","ラインを読む","Lire la ligne"],"16 sensors, 4 select lines, 1 analog input":["16 सेंसर, 4 सिलेक्ट लाइन, 1 एनालॉग इनपुट","16 Sensoren, 4 Auswahlleitungen, 1 Analogeingang","センサー16個、選択線4本、アナログ入力1つ","16 capteurs, 4 lignes de sélection, 1 entrée analogique"],"Detect the junction":["जंक्शन पहचानना","Kreuzung erkennen","分岐点を検出","Détecter l’intersection"],"Junctions and dead ends, with U-turns":["जंक्शन और बंद रास्ते, यू-टर्न के साथ","Kreuzungen und Sackgassen, mit Wenden","分岐点と行き止まり、Uターン対応","Intersections et impasses, avec demi-tours"],"Record the path":["रास्ता दर्ज करना","Weg speichern","経路を記録","Enregistrer le parcours"],"Saved in EEPROM, then optimized":["EEPROM में सहेजा, फिर सुधारा","Im EEPROM gespeichert, dann optimiert","EEPROMに保存して最適化","Sauvegardé en EEPROM puis optimisé"],"In Development — Virtual Project":["निर्माणाधीन — वर्चुअल प्रोजेक्ट","In Entwicklung — virtuelles Projekt","開発中 — 仮想プロジェクト","En développement — projet virtuel"],"Robotics Spider":["रोबोटिक स्पाइडर","Roboterspinne","クモ型ロボット","Araignée robotique"],"Concept and virtual prototype":["अवधारणा और वर्चुअल प्रोटोटाइप","Konzept und virtueller Prototyp","コンセプトと仮想プロトタイプ","Concept et prototype virtuel"],"5 of 8 stages done":["8 में से 5 चरण पूरे","5 von 8 Phasen erledigt","8段階中5段階完了","5 étapes sur 8 terminées"],"An in-development virtual spider robot with a defined concept and system architecture, initial Tinkercad design, Arduino control code, and project documentation.":["निर्माणाधीन वर्चुअल स्पाइडर रोबोट, जिसकी अवधारणा, सिस्टम आर्किटेक्चर, शुरुआती Tinkercad डिज़ाइन, Arduino कंट्रोल कोड और दस्तावेज़ तैयार हैं।","Ein virtueller Spinnenroboter in Entwicklung mit definiertem Konzept und Systemarchitektur, erstem Tinkercad-Entwurf, Arduino-Steuercode und Dokumentation.","コンセプトとシステム構成、Tinkercadの初期設計、Arduino制御コード、ドキュメントをそろえた開発中の仮想クモ型ロボットです。","Un robot araignée virtuel en développement : concept et architecture définis, première conception Tinkercad, code de commande Arduino et documentation."],"Concept Research":["अवधारणा अनुसंधान","Konzeptrecherche","コンセプト調査","Étude du concept"],"Architecture Planning":["आर्किटेक्चर योजना","Architekturplanung","構成設計","Conception de l’architecture"],"Arduino Control Code":["Arduino कंट्रोल कोड","Arduino-Steuercode","Arduino制御コード","Code de commande Arduino"],"Project Documentation":["प्रोजेक्ट दस्तावेज़","Projektdokumentation","プロジェクト文書","Documentation du projet"],"Current status":["वर्तमान स्थिति","Aktueller Stand","現在の状況","État actuel"],"The concept, system architecture, initial Tinkercad design, Arduino control code, and project documentation are in place. Webots modeling, simulation, and testing remain pending.":["अवधारणा, सिस्टम आर्किटेक्चर, शुरुआती Tinkercad डिज़ाइन, Arduino कंट्रोल कोड और दस्तावेज़ तैयार हैं। Webots मॉडलिंग, सिमुलेशन और परीक्षण बाकी हैं।","Konzept, Systemarchitektur, erster Tinkercad-Entwurf, Arduino-Steuercode und Dokumentation liegen vor. Webots-Modellierung, Simulation und Tests stehen noch aus.","コンセプト、システム構成、Tinkercadの初期設計、Arduino制御コード、ドキュメントは完成しています。Webotsでのモデリング、シミュレーション、テストはこれからです。","Le concept, l’architecture, la première conception Tinkercad, le code Arduino et la documentation sont prêts. La modélisation Webots, la simulation et les tests restent à faire."],"Completed — Tinkercad Simulation":["पूर्ण — Tinkercad सिमुलेशन","Abgeschlossen — Tinkercad-Simulation","完成 — Tinkercadシミュレーション","Terminé — simulation Tinkercad"],"Arduino Ultrasonic Radar":["Arduino अल्ट्रासोनिक रडार","Arduino-Ultraschallradar","Arduino超音波レーダー","Radar à ultrasons Arduino"],"Servo and ultrasonic scanning simulation":["सर्वो और अल्ट्रासोनिक स्कैनिंग सिमुलेशन","Scan-Simulation mit Servo und Ultraschall","サーボと超音波によるスキャンのシミュレーション","Simulation de balayage avec servo et ultrasons"],"A Tinkercad simulation using a servo-mounted ultrasonic sensor to scan approximately 180 degrees, measure distance, and produce serial output for radar-style visualization.":["एक Tinkercad सिमुलेशन जिसमें सर्वो पर लगा अल्ट्रासोनिक सेंसर लगभग 180 डिग्री स्कैन करता है, दूरी मापता है और रडार जैसे दृश्य के लिए सीरियल आउटपुट देता है।","Eine Tinkercad-Simulation: Ein Ultraschallsensor auf einem Servo scannt etwa 180 Grad, misst Entfernungen und gibt serielle Daten für eine Radardarstellung aus.","サーボに載せた超音波センサーで約180度を走査して距離を測り、レーダー風表示用のシリアル出力を行うTinkercadシミュレーションです。","Simulation Tinkercad : un capteur à ultrasons monté sur servo balaie environ 180 degrés, mesure les distances et envoie des données série pour un affichage de type radar."],"Ultrasonic sensor":["अल्ट्रासोनिक सेंसर","Ultraschallsensor","超音波センサー","Capteur à ultrasons"],"Servo motor":["सर्वो मोटर","Servomotor","サーボモーター","Servomoteur"],"Skills demonstrated":["प्रदर्शित कौशल","Gezeigte Kenntnisse","活用したスキル","Compétences mises en œuvre"],"Arduino programming · Distance sensing · Servo control · Object detection · Hardware/software integration":["Arduino प्रोग्रामिंग · दूरी मापन · सर्वो कंट्रोल · वस्तु पहचान · हार्डवेयर/सॉफ़्टवेयर एकीकरण","Arduino-Programmierung · Abstandsmessung · Servosteuerung · Objekterkennung · Hardware/Software-Integration","Arduinoプログラミング · 距離計測 · サーボ制御 · 物体検出 · ハードウェアとソフトウェアの統合","Programmation Arduino · mesure de distance · commande de servo · détection d’objets · intégration matériel/logiciel"],"Ultrasonic Obstacle Detection":["अल्ट्रासोनिक बाधा पहचान","Ultraschall-Hinderniserkennung","超音波障害物検知","Détection d’obstacles par ultrasons"],"Arduino decision-making simulation":["Arduino निर्णय सिमुलेशन","Arduino-Simulation zur Entscheidungslogik","Arduino判断ロジックのシミュレーション","Simulation de prise de décision Arduino"],"A Tinkercad-tested Arduino simulation that detects obstacles in front, left, and right directions and applies basic decision-making logic.":["Tinkercad में परखा गया Arduino सिमुलेशन जो आगे, बाएँ और दाएँ की बाधाएँ पहचानता है और बुनियादी निर्णय लॉजिक लागू करता है।","Eine in Tinkercad getestete Arduino-Simulation, die Hindernisse vorne, links und rechts erkennt und einfache Entscheidungen trifft.","前方、左、右の障害物を検知し、基本的な判断ロジックを適用するArduinoシミュレーションです。Tinkercadで検証しました。","Simulation Arduino testée sur Tinkercad, qui détecte les obstacles devant, à gauche et à droite et applique une logique de décision simple."],"Work completed":["पूरा किया गया काम","Erledigte Arbeiten","実施した作業","Travail réalisé"],"Wrote the Arduino code · Implemented ultrasonic sensing · Front/left/right detection logic · Decision-making logic · Tested in Tinkercad · Refined code based on simulation behavior":["Arduino कोड लिखा · अल्ट्रासोनिक सेंसिंग लागू की · आगे/बाएँ/दाएँ पहचान लॉजिक · निर्णय लॉजिक · Tinkercad में परीक्षण · सिमुलेशन के आधार पर कोड सुधारा","Arduino-Code geschrieben · Ultraschallmessung umgesetzt · Erkennung vorne/links/rechts · Entscheidungslogik · Test in Tinkercad · Code anhand der Simulation verbessert","Arduinoコードの作成 · 超音波検知の実装 · 前方・左右の検知ロジック · 判断ロジック · Tinkercadでの検証 · 結果に基づくコード改善","Code Arduino · détection par ultrasons · logique avant/gauche/droite · prise de décision · tests sur Tinkercad · code affiné selon la simulation"],"Completed — Software Project":["पूर्ण — सॉफ़्टवेयर प्रोजेक्ट","Abgeschlossen — Softwareprojekt","完成 — ソフトウェアプロジェクト","Terminé — projet logiciel"],"Python Todo List":["Python टू-डू सूची","Python-Aufgabenliste","Python ToDoリスト","Liste de tâches en Python"],"Individual Software Project":["व्यक्तिगत सॉफ़्टवेयर प्रोजेक्ट","Eigenes Softwareprojekt","個人のソフトウェアプロジェクト","Projet logiciel individuel"],"A command-line task manager written in Python with persistent .txt file storage. Supports adding, editing, deleting and searching tasks, with saved tasks reloaded automatically on start.":["Python में लिखा कमांड-लाइन टास्क मैनेजर, जो .txt फ़ाइल में डेटा सहेजता है। कार्य जोड़ना, बदलना, हटाना और खोजना संभव है, और सहेजे कार्य शुरू होते ही लोड होते हैं।","Ein Aufgabenmanager für die Kommandozeile in Python mit Speicherung in .txt-Dateien. Aufgaben lassen sich anlegen, ändern, löschen und suchen und werden beim Start geladen.",".txtファイルにデータを保存する、Python製のコマンドラインのタスク管理ツールです。追加、編集、削除、検索ができ、起動時に保存済みタスクを読み込みます。","Gestionnaire de tâches en ligne de commande écrit en Python, avec stockage en fichier .txt. Ajout, modification, suppression et recherche, avec rechargement au démarrage."],"Concepts demonstrated":["प्रदर्शित अवधारणाएँ","Gezeigte Konzepte","使用した概念","Notions mises en œuvre"],"Functions · Loops · Conditional logic · File read/write · Menu-driven program structure":["फ़ंक्शन · लूप · कंडीशनल लॉजिक · फ़ाइल पढ़ना/लिखना · मेनू आधारित प्रोग्राम संरचना","Funktionen · Schleifen · Bedingungen · Dateien lesen/schreiben · menügesteuerter Aufbau","関数 · ループ · 条件分岐 · ファイル読み書き · メニュー形式の構成","Fonctions · boucles · conditions · lecture/écriture de fichiers · programme à menus"],"Engineering skills":["इंजीनियरिंग कौशल","Technische Kenntnisse","技術スキル","Compétences techniques"],"Programming":["प्रोग्रामिंग","Programmierung","プログラミング","Programmation"],"Arduino Programming":["Arduino प्रोग्रामिंग","Arduino-Programmierung","Arduinoプログラミング","Programmation Arduino"],"Embedded & Hardware":["एम्बेडेड और हार्डवेयर","Embedded und Hardware","組み込みとハードウェア","Embarqué et matériel"],"QTR/IR Sensors":["QTR/IR सेंसर","QTR/IR-Sensoren","QTR/IRセンサー","Capteurs QTR/IR"],"Ultrasonic Sensors":["अल्ट्रासोनिक सेंसर","Ultraschallsensoren","超音波センサー","Capteurs à ultrasons"],"DC and Servo Motors":["DC और सर्वो मोटर","DC- und Servomotoren","DCモーターとサーボモーター","Moteurs CC et servomoteurs"],"TB6612FNG and L298N Motor Drivers":["TB6612FNG और L298N मोटर ड्राइवर","Motortreiber TB6612FNG und L298N","モータードライバー TB6612FNG・L298N","Pilotes moteur TB6612FNG et L298N"],"PWM Motor Control":["PWM मोटर कंट्रोल","PWM-Motorsteuerung","PWMモーター制御","Commande moteur PWM"],"Used in Line Following Robot":["लाइन फ़ॉलोइंग रोबोट में उपयोग","Eingesetzt im Linienfolger","ライントレースロボットで使用","Utilisé dans le robot suiveur de ligne"],"Sensor Calibration":["सेंसर कैलिब्रेशन","Sensorkalibrierung","センサー校正","Étalonnage des capteurs"],"Debugging":["डिबगिंग","Fehlersuche","デバッグ","Débogage"],"Robotics & Navigation":["रोबोटिक्स और नेविगेशन","Robotik und Navigation","ロボティクスとナビゲーション","Robotique et navigation"],"Meshmerize, guided algorithm work":["Meshmerize, मार्गदर्शन में एल्गोरिदम कार्य","Meshmerize, Algorithmen unter Anleitung","Meshmerize、指導を受けたアルゴリズム開発","Meshmerize, algorithmes avec accompagnement"],"Junction Detection":["जंक्शन पहचान","Kreuzungserkennung","分岐点検出","Détection d’intersections"],"Used in Meshmerize":["Meshmerize में उपयोग","Eingesetzt in Meshmerize","Meshmerizeで使用","Utilisé dans Meshmerize"],"Maze Navigation":["भूलभुलैया नेविगेशन","Labyrinth-Navigation","迷路ナビゲーション","Navigation en labyrinthe"],"Development Tools":["विकास उपकरण","Entwicklungswerkzeuge","開発ツール","Outils de développement"],"Team work":["टीम कार्य","Teamarbeit","チーム活動","Travail d’équipe"],"Automation Team Member · Club of 100+ members":["ऑटोमेशन टीम सदस्य · 100+ सदस्यों का क्लब","Mitglied im Automationsteam · Club mit über 100 Mitgliedern","自動化チームメンバー · 100人以上のクラブ","Membre de l’équipe automatisation · club de plus de 100 membres"],"Researched and evaluated components for robotics projects.":["रोबोटिक्स प्रोजेक्ट के लिए पुर्ज़ों का शोध और मूल्यांकन किया।","Komponenten für Robotikprojekte recherchiert und bewertet.","ロボットプロジェクト向けの部品を調査・評価しました。","Recherche et évaluation de composants pour des projets de robotique."],"Contributed to project testing, troubleshooting, and technical discussions.":["प्रोजेक्ट परीक्षण, समस्या निवारण और तकनीकी चर्चाओं में योगदान दिया।","Bei Tests, Fehlersuche und technischen Diskussionen mitgewirkt.","プロジェクトのテスト、不具合対応、技術的な議論に参加しました。","Participation aux tests, au dépannage et aux échanges techniques."],"Supported junior members and helped organize technical activities.":["जूनियर सदस्यों की मदद की और तकनीकी गतिविधियाँ आयोजित करने में सहयोग दिया।","Jüngere Mitglieder unterstützt und technische Aktivitäten mitorganisiert.","後輩メンバーを支援し、技術イベントの運営を手伝いました。","Accompagnement des nouveaux membres et aide à l’organisation d’activités techniques."],"ThetaShift — Spherical Robot":["ThetaShift — गोलाकार रोबोट","ThetaShift — Kugelroboter","ThetaShift — 球体ロボット","ThetaShift — robot sphérique"],"Former Team Lead · Competition Project Completed":["पूर्व टीम लीड · प्रतियोगिता प्रोजेक्ट पूर्ण","Ehemaliger Teamleiter · Wettbewerbsprojekt abgeschlossen","元チームリーダー · 大会プロジェクト完了","Ancien chef d’équipe · projet de compétition terminé"],"Coordinated progress across departments and supported robot discussions, presentations, and building.":["विभागों के बीच प्रगति का समन्वय किया और रोबोट की चर्चा, प्रस्तुति व निर्माण में सहयोग दिया।","Fortschritt zwischen den Bereichen koordiniert und Besprechungen, Präsentationen und Bau unterstützt.","部門間の進捗を調整し、ロボットの議論、発表、製作を支援しました。","Coordination entre les pôles et soutien aux discussions, présentations et à la construction du robot."],"Technical events and lectures":["तकनीकी कार्यक्रम और व्याख्यान","Fachveranstaltungen und Vorträge","技術イベントと講演","Événements et conférences techniques"],"Organizer: NXP":["आयोजक: NXP","Veranstalter: NXP","主催：NXP","Organisateur : NXP"],"Embedded Systems · Motor Control":["एम्बेडेड सिस्टम · मोटर कंट्रोल","Embedded Systems · Motorsteuerung","組み込みシステム · モーター制御","Systèmes embarqués · commande moteur"],"Attended a technical session exploring motor-control development workflows and tools.":["मोटर-कंट्रोल विकास की प्रक्रियाओं और टूल पर तकनीकी सत्र में भाग लिया।","Teilnahme an einer Fachsitzung zu Abläufen und Werkzeugen der Motorsteuerungs-Entwicklung.","モーター制御の開発手順とツールに関する技術セッションに参加しました。","Session technique sur les méthodes et outils de développement de la commande moteur."],"Research Lecture · Microrobotics":["शोध व्याख्यान · माइक्रोरोबोटिक्स","Forschungsvortrag · Mikrorobotik","研究講演 · マイクロロボティクス","Conférence de recherche · microrobotique"],"Attended a research lecture exploring microrobotics and its applications in biomedicine.":["माइक्रोरोबोटिक्स और बायोमेडिसिन में उसके उपयोग पर शोध व्याख्यान में भाग लिया।","Besuch eines Forschungsvortrags über Mikrorobotik und ihre Anwendungen in der Biomedizin.","マイクロロボティクスと生物医学への応用に関する研究講演を聴講しました。","Conférence de recherche sur la microrobotique et ses applications biomédicales."],"Organizer: International Union of Railways (UIC)":["आयोजक: International Union of Railways (UIC)","Veranstalter: Internationaler Eisenbahnverband (UIC)","主催：国際鉄道連合 (UIC)","Organisateur : Union internationale des chemins de fer (UIC)"],"Computer Vision · Deep Learning · Railway Monitoring":["कंप्यूटर विज़न · डीप लर्निंग · रेलवे निगरानी","Computer Vision · Deep Learning · Bahnüberwachung","コンピュータビジョン · 深層学習 · 鉄道監視","Vision par ordinateur · apprentissage profond · surveillance ferroviaire"],"Attended a technical webinar covering computer vision and deep learning applications in railway track monitoring and railway operations.":["रेलवे ट्रैक निगरानी और संचालन में कंप्यूटर विज़न और डीप लर्निंग पर तकनीकी वेबिनार में भाग लिया।","Teilnahme an einem Webinar über Computer Vision und Deep Learning in Gleisüberwachung und Bahnbetrieb.","鉄道の軌道監視と運行におけるコンピュータビジョンと深層学習の応用に関するウェビナーに参加しました。","Webinaire sur la vision par ordinateur et l’apprentissage profond pour la surveillance des voies et l’exploitation ferroviaire."],"Robotics Middleware · Autonomous Navigation":["रोबोटिक्स मिडलवेयर · स्वायत्त नेविगेशन","Robotik-Middleware · Autonome Navigation","ロボットミドルウェア · 自律ナビゲーション","Middleware robotique · navigation autonome"],"Introductory exposure to ROS 2 nodes, topics, actions, LiDAR, SLAM, Nav2 and Gazebo.":["ROS 2 nodes, topics, actions, LiDAR, SLAM, Nav2 और Gazebo का प्रारंभिक परिचय।","Erste Einblicke in ROS-2-Nodes, Topics, Actions, LiDAR, SLAM, Nav2 und Gazebo.","ROS 2のノード、トピック、アクション、LiDAR、SLAM、Nav2、Gazeboの入門的な内容に触れました。","Première approche des nœuds, topics et actions ROS 2, du LiDAR, du SLAM, de Nav2 et de Gazebo."],"Robotics Events · Competitions":["रोबोटिक्स कार्यक्रम · प्रतियोगिताएँ","Robotik-Events · Wettbewerbe","ロボットイベント · 大会","Événements robotiques · compétitions"],"Attended both events and participated in robotics competitions, including Meshmerize, Line Follower and ThetaShift at Techfest, and competition activities at TechConnect.":["दोनों कार्यक्रमों में भाग लिया; Techfest में Meshmerize, Line Follower और ThetaShift सहित रोबोटिक्स प्रतियोगिताओं और TechConnect की प्रतियोगिता गतिविधियों में हिस्सा लिया।","Teilnahme an beiden Veranstaltungen und an Robotikwettbewerben, darunter Meshmerize, Line Follower und ThetaShift beim Techfest sowie Wettbewerbe beim TechConnect.","両イベントに参加し、TechfestではMeshmerize、Line Follower、ThetaShiftなどのロボット競技に、TechConnectでも競技企画に出場しました。","Participation aux deux événements et à des compétitions de robotique, dont Meshmerize, Line Follower et ThetaShift au Techfest, ainsi qu’au TechConnect."],"I learn engineering by building, testing, and improving.":["मैं बनाकर, परखकर और सुधारकर इंजीनियरिंग सीखता हूँ।","Ich lerne Technik durch Bauen, Testen und Verbessern.","作って、試して、改良しながら工学を学んでいます。","J’apprends l’ingénierie en construisant, en testant et en améliorant."],"I'm Siddhant, a Computer Engineering student at SKNCOE, Pune, focused on Robotics and Autonomous Systems.":["मैं सिद्धांत हूँ, SKNCOE, पुणे में कंप्यूटर इंजीनियरिंग का छात्र। मेरा ध्यान रोबोटिक्स और स्वायत्त प्रणालियों पर है।","Ich bin Siddhant, Student der Informatiktechnik am SKNCOE in Pune, mit Schwerpunkt Robotik und autonome Systeme.","プネーのSKNCOEでコンピュータ工学を学ぶSiddhantです。ロボティクスと自律システムに力を入れています。","Je suis Siddhant, étudiant en génie informatique au SKNCOE à Pune, spécialisé en robotique et systèmes autonomes."],"My interest lies in understanding how software interacts with physical systems — from sensor readings and motor control to navigation and autonomous decision-making.":["मेरी रुचि यह समझने में है कि सॉफ़्टवेयर भौतिक प्रणालियों से कैसे जुड़ता है — सेंसर रीडिंग और मोटर कंट्रोल से लेकर नेविगेशन और स्वायत्त निर्णय तक।","Mich interessiert, wie Software mit physischen Systemen zusammenwirkt – von Sensorwerten und Motorsteuerung bis zu Navigation und autonomen Entscheidungen.","センサーの読み取りやモーター制御から、ナビゲーションや自律的な判断まで、ソフトウェアが物理システムとどう関わるかに関心があります。","Je m’intéresse à la façon dont le logiciel agit sur les systèmes physiques : mesures des capteurs, commande des moteurs, navigation et décision autonome."],"Through hands-on robotics projects, I've worked on line-following control, maze-solving logic, sensor integration, and embedded programming.":["रोबोटिक्स प्रोजेक्ट के ज़रिए मैंने लाइन-फ़ॉलोइंग कंट्रोल, भूलभुलैया लॉजिक, सेंसर एकीकरण और एम्बेडेड प्रोग्रामिंग पर काम किया है।","In praktischen Robotikprojekten habe ich an Linienregelung, Labyrinthlogik, Sensorintegration und Embedded-Programmierung gearbeitet.","実践的なロボットプロジェクトを通じて、ライントレース制御、迷路探索ロジック、センサー統合、組み込みプログラミングに取り組んできました。","À travers des projets concrets, j’ai travaillé sur le suivi de ligne, la résolution de labyrinthes, l’intégration de capteurs et la programmation embarquée."],"I believe engineering is not just about making something work. It's about understanding why it works, identifying where it fails, and making it better.":["मेरा मानना है कि इंजीनियरिंग सिर्फ़ किसी चीज़ को चलाना नहीं है। यह समझना है कि वह क्यों चलती है, कहाँ विफल होती है और उसे बेहतर कैसे बनाएँ।","Für mich heißt Ingenieurarbeit nicht nur, dass etwas funktioniert, sondern zu verstehen, warum, wo es versagt, und es zu verbessern.","工学とは、ただ動くものを作ることではないと考えています。なぜ動くのかを理解し、どこで失敗するかを見つけ、より良くすることです。","Pour moi, l’ingénierie ne consiste pas seulement à faire fonctionner quelque chose, mais à comprendre pourquoi ça marche, où ça échoue, et à l’améliorer."],"B.E. Computer Engineering":["बी.ई. कंप्यूटर इंजीनियरिंग","B.E. Informatiktechnik","工学士（コンピュータ工学）","B.E. en génie informatique"],"Second year, expected to finish in 2029":["दूसरा वर्ष, 2029 में पूरा होने की उम्मीद","Zweites Jahr, Abschluss voraussichtlich 2029","2年生、2029年卒業予定","Deuxième année, diplôme prévu en 2029"],"First-year CGPA out of 10":["प्रथम वर्ष CGPA, 10 में से","CGPA im ersten Jahr, von 10","1年次のCGPA（10点満点）","CGPA de première année sur 10"],"Let's connect":["आइए जुड़ें","Kontakt aufnehmen","お気軽にご連絡ください","Restons en contact"],"I'm interested in robotics, embedded systems, autonomous technologies and engineering opportunities. Feel free to reach out for technical discussions, collaboration and relevant opportunities.":["मेरी रुचि रोबोटिक्स, एम्बेडेड सिस्टम, स्वायत्त तकनीक और इंजीनियरिंग अवसरों में है। तकनीकी चर्चा, सहयोग और अवसरों के लिए बेझिझक संपर्क करें।","Ich interessiere mich für Robotik, eingebettete Systeme, autonome Technologien und Stellen im Ingenieurbereich. Melden Sie sich gern für Fachgespräche, Zusammenarbeit und passende Angebote.","ロボティクス、組み込みシステム、自律技術、エンジニアリング関連の機会に関心があります。技術的な相談、共同開発、お仕事の機会などお気軽にご連絡ください。","Je m’intéresse à la robotique, aux systèmes embarqués, aux technologies autonomes et aux opportunités d’ingénierie. N’hésitez pas à me contacter pour échanger, collaborer ou proposer une opportunité."],"Phone":["फ़ोन","Telefon","電話","Téléphone"],"Copied to clipboard":["क्लिपबोर्ड पर कॉपी हो गया","In die Zwischenablage kopiert","クリップボードにコピーしました","Copié dans le presse-papiers"],"Could not copy. Please copy it manually.":["कॉपी नहीं हो सका। कृपया स्वयं कॉपी करें।","Kopieren fehlgeschlagen. Bitte manuell kopieren.","コピーできませんでした。手動でコピーしてください。","Copie impossible. Veuillez copier manuellement."],"This file is not available right now. Please email me.":["यह फ़ाइल अभी उपलब्ध नहीं है। कृपया मुझे ईमेल करें।","Diese Datei ist gerade nicht verfügbar. Bitte schreiben Sie mir.","このファイルは現在利用できません。メールでご連絡ください。","Ce fichier n’est pas disponible. Veuillez m’envoyer un e-mail."],"Back to top ↑":["ऊपर जाएँ ↑","Nach oben ↑","トップへ戻る ↑","Haut de page ↑"]};
+let lang='en';try{const s=localStorage.getItem('lang');if(LANGS.includes(s))lang=s}catch(e){}
+function tr(s){return lang==='en'?s:(T[s]?.[LANGS.indexOf(lang)-1]||s)}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer: fine)').matches;
+$('#year').textContent=new Date().getFullYear();
+
+/* accordion: height opens first, text fades in after. Resume menu keeps its pop. */
+$$('details').forEach(d=>{const s=d.querySelector('summary'),body=s.nextElementSibling,menu=d.matches('.resumes');body.classList.add('pop');
+  s.addEventListener('click',e=>{if(still)return;e.preventDefault();
+    const closing=d.open&&!d.dataset.closing,from=d.open?body.offsetHeight:0;
+    body.getAnimations({subtree:true}).forEach(a=>a.cancel());delete d.dataset.closing;
+    d.open=true;
+    let a;
+    if(menu){const f=[{opacity:0,transform:'scale(.9)'},{opacity:1,transform:'none'}];a=body.animate(closing?f.reverse():f,{duration:180,easing:'ease-out'})}
+    else{const full=body.offsetHeight,shutBox={height:'0px',paddingTop:'0px',paddingBottom:'0px',marginBottom:'0px',borderTopWidth:'0px',borderBottomWidth:'0px',overflow:'hidden'};
+      a=body.animate(closing?[{height:from+'px',overflow:'hidden'},shutBox]:[shutBox,{height:full+'px',overflow:'hidden'}],{duration:closing?220:320,easing:'cubic-bezier(.3,.7,.2,1)'});
+      if(!closing)[...body.children].forEach(c=>c.animate([{opacity:0,translate:'0 6px'},{opacity:1,translate:'0 0'}],{duration:260,delay:160,fill:'backwards'}))}
+    if(closing){d.dataset.closing=1;a.onfinish=()=>{d.open=false;delete d.dataset.closing}}
+  });
+});
+
+/* show a real photo when the file exists, otherwise keep the drawing */
+$$('[data-photo]').forEach(box=>{const i=new Image();i.alt=box.dataset.alt;box.classList.add('loading');i.onerror=()=>box.classList.remove('loading');i.onload=()=>{box.classList.remove('loading');box.replaceChildren(i);box.classList.add('has-photo');box.removeAttribute('aria-hidden')};i.src=box.dataset.photo});
+
+const rm=$('.resumes');
+const shut=()=>{if(rm.open)rm.querySelector('summary').click()};
+addEventListener('click',e=>{if(!rm.contains(e.target))shut()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&rm.open){shut();rm.querySelector('summary').focus()}});
+
+/* theme + menu */
+let recolor=()=>{};
+$('#themeBtn').onclick=()=>{const b=$('#themeBtn');b.classList.remove('squash');void b.offsetWidth;b.classList.add('squash');const t=root.dataset.theme==='dark'?'light':'dark';const flip=()=>{root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}recolor()};
+  if(still||!document.startViewTransition)return flip();
+  const r=b.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  root.classList.add('wiping');const v=document.startViewTransition(flip);
+  v.ready.then(()=>root.animate({clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${R}px at ${x}px ${y}px)`]},{duration:600,easing:'cubic-bezier(.65,0,.35,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
+  v.finished.finally(()=>root.classList.remove('wiping'))};
+const menu=$('#menuBtn'),links=$('#links');
+const setMenu=o=>{links.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!links.classList.contains('open'));
+links.onclick=e=>{if(e.target.closest('a'))setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+/* staggered reveal */
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.reveal').forEach(el=>io.observe(el));
+}else $$('.reveal').forEach(el=>el.classList.add('in'));
+
+/* scroll-linked motion */
+const hero=$('#hero'),navLinks=[...$$('.links a')];
+const pill=document.createElement('li');pill.className='pill';pill.setAttribute('aria-hidden','true');links.append(pill);
+let at=-1;
+function movePill(){
+  const i=navLinks.findIndex(a=>a.classList.contains('active'));
+  if(i<0){pill.style.opacity=0;at=-1;return}
+  const a=navLinks[i];
+  if(i!==at){pill.classList.toggle('fwd',i>at);pill.classList.toggle('back',i<at);at=i}
+  pill.style.left=a.offsetLeft+'px';pill.style.right=links.clientWidth-a.offsetLeft-a.offsetWidth+'px';pill.style.opacity=1;
+}
+const sections=[...$$('section[id]')],bar=$('#progress');
+let tops=[],max=0,current=null;
+function measure(){tops=sections.map(s=>s.offsetTop);max=root.scrollHeight-innerHeight}
+function update(){
+  bar.style.transform=`scaleX(${max>0?Math.min(1,scrollY/max):0})`;
+  const line=scrollY+innerHeight*.35;let cur='';
+  sections.forEach((s,i)=>{if(tops[i]<line)cur='#'+s.id});
+  if(cur===current)return;current=cur;
+  navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')===cur));
+  movePill();
+}
+let queued=false;
+function onScroll(){if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;update()})}}
+function refresh(){measure();current=null;update()}
+
+/* WebGL maze: depth-first exploration, then breadth-first shortest path */
+const cv=$('#maze'),gl=cv.getContext('webgl',{antialias:true,alpha:true});
+let draw=()=>{};
+if(gl){
+  const N=11,key=(x,y)=>y*N+x,xy=k=>[k%N,k/N|0];
+  let open,walls,explore,path,clock=still?1e6:0;
+  function build(){
+    open=Array.from({length:N*N},()=>new Set());
+    const near=k=>{const[x,y]=xy(k);return[[1,0],[-1,0],[0,1],[0,-1]].map(([a,b])=>[x+a,y+b]).filter(([a,b])=>a>=0&&b>=0&&a<N&&b<N).map(([a,b])=>key(a,b))};
+    const link=(a,b)=>{open[a].add(b);open[b].add(a)};
+    const seen=new Set([0]),stack=[0];
+    while(stack.length){const c=stack.at(-1),n=near(c).filter(k=>!seen.has(k));if(!n.length){stack.pop();continue}const k=n[Math.random()*n.length|0];link(c,k);seen.add(k);stack.push(k)}
+    const goal=N*N-1;
+    explore=[];const v=new Set([0]);
+    (function dfs(c){if(c===goal)return true;for(const n of open[c]){if(v.has(n))continue;v.add(n);explore.push([c,n]);if(dfs(n))return true;explore.push([n,c])}return false})(0);
+    const prev={0:-1},q=[0];
+    for(const c of q)for(const n of open[c])if(!(n in prev)){prev[n]=c;q.push(n)}
+    path=[];for(let c=goal;prev[c]>=0;c=prev[c])path.unshift([prev[c],c]);
+    walls=[];
+    for(let y=0;y<N;y++)for(let x=0;x<N;x++){
+      const c=key(x,y);
+      if(y===0)walls.push([x,0,x+1,0]);
+      if(x===0)walls.push([0,y,0,y+1]);
+      if(x===N-1||!open[c].has(c+1))walls.push([x+1,y,x+1,y+1]);
+      if(y===N-1||!open[c].has(c+N))walls.push([x,y+1,x+1,y+1]);
+    }
+  }
+  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+  const pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,`attribute vec3 p;uniform float tilt,spin,asp,zoom;uniform vec2 off;varying float d;
+  void main(){float c=cos(spin),s=sin(spin);vec3 q=vec3(c*p.x-s*p.y,s*p.x+c*p.y,p.z);
+  float ct=cos(tilt),st=sin(tilt);vec3 r=vec3(q.x,ct*q.y+st*q.z,-st*q.y+ct*q.z);
+  float w=3.2-r.z*.9+r.y*.35*sin(tilt);d=w;
+  gl_Position=vec4(r.x*zoom*3./asp+off.x*w,r.y*zoom*3.+off.y*w,0.,w);}`));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision mediump float;uniform vec3 col;uniform float a;varying float d;
+  void main(){gl_FragColor=vec4(col,a*clamp(1.9-d*.3,.25,1.));}`));
+  gl.linkProgram(pr);gl.useProgram(pr);
+  const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,3,gl.FLOAT,false,0,0);
+  gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+  const U=n=>gl.getUniformLocation(pr,n);
+  const u={tilt:U('tilt'),spin:U('spin'),asp:U('asp'),zoom:U('zoom'),off:U('off'),col:U('col'),a:U('a')};
+  let ink,acc,alt,third;
+  const rgb=v=>{const h=getComputedStyle(root).getPropertyValue(v).trim().slice(1);return[0,2,4].map(i=>parseInt(h.substr(i,2),16)/255)};
+  const P=(x,y,z)=>[(x/N-.5)*1.5,(.5-y/N)*1.5,z];
+  const quad=(out,a,b,c,d)=>out.push(...a,...b,...c,...a,...c,...d);
+  const flat=(out,x1,y1,x2,y2,w,z)=>{const l=Math.hypot(x2-x1,y2-y1)||1,nx=-(y2-y1)/l*w,ny=(x2-x1)/l*w,ex=(x2-x1)/l*w,ey=(y2-y1)/l*w;
+    quad(out,P(x1-ex+nx,y1-ey+ny,z),P(x2+ex+nx,y2+ey+ny,z),P(x2+ex-nx,y2+ey-ny,z),P(x1-ex-nx,y1-ey-ny,z))};
+  const emit=(verts,col,a)=>{if(!verts.length)return;gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(verts),gl.DYNAMIC_DRAW);gl.uniform3fv(u.col,col);gl.uniform1f(u.a,a);gl.drawArrays(gl.TRIANGLES,0,verts.length/3)};
+  const trail=(steps,t,w,z)=>{const out=[];let head=[.5,.5];
+    for(let i=0;i<steps.length&&i<t;i++){const[a,b]=steps[i],[ax,ay]=xy(a),[bx,by]=xy(b),f=Math.min(1,t-i);
+      head=[ax+.5+(bx-ax)*f,ay+.5+(by-ay)*f];flat(out,ax+.5,ay+.5,...head,w,z)}
+    return[out,head]};
+  draw=()=>{
+    const W=cv.clientWidth,H=cv.clientHeight,dpr=Math.min(1.5,devicePixelRatio||1);
+    if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+    gl.viewport(0,0,cv.width,cv.height);gl.clear(gl.COLOR_BUFFER_BIT);
+    const narrow=W<900,asp=W/H;
+    gl.uniform1f(u.asp,asp);gl.uniform1f(u.tilt,.95);gl.uniform1f(u.spin,.62);
+    gl.uniform1f(u.zoom,narrow?Math.min(.58,asp*.82):.72);
+    gl.uniform2f(u.off,narrow?0:.45,narrow?-.48:0);
+    const top=[],side=[];
+    for(const[a,b,c,d]of walls){quad(side,P(a,b,0),P(c,d,0),P(c,d,.055),P(a,b,.055));flat(top,a,b,c,d,.05,.055)}
+    const fade=1;
+    emit(side,ink,.09*fade+.04);emit(top,ink,(root.dataset.theme==="light"?.65:.42)*fade+.12);
+    const tx=clock*9,tp=tx-explore.length-4;
+    emit(trail(explore,tx,.07,.008)[0],acc,.6);
+    const solving=tp>0,[line,h]=solving?trail(path,tp,.13,.016):[null,trail(explore,tx,0,0)[1]];
+    if(line)emit(line,alt,1);
+    const bot=[];flat(bot,h[0]-.01,h[1],h[0]+.01,h[1],.26,.07);emit(bot,solving?alt:acc,1);
+    const g=[];flat(g,N-.51,N-.5,N-.49,N-.5,.2,.02);emit(g,third,1);
+    const msg=tr(still?'Shortest path through a sample maze':solving?'Following the shortest path (BFS)':'Exploring (DFS)');if($('#mazeState').textContent!==msg)$('#mazeState').textContent=msg;
+    return tp>path.length+25;
+  };
+  recolor=()=>{ink=rgb('--ink');acc=rgb('--accent');alt=rgb('--accent-2');third=rgb('--accent-3');draw()};
+  build();recolor();
+  $('#newMaze').onclick=()=>{build();clock=still?1e6:0;draw()};
+  let last=0,visible=true;
+  if('IntersectionObserver' in window)new IntersectionObserver(e=>visible=e[0].intersectionRatio>.25,{threshold:[0,.25]}).observe(hero);
+  if(!still)requestAnimationFrame(function loop(now){
+    if(now-last>=32){const dt=Math.min(.05,(now-last)/1000||0);last=now;
+      if(visible){clock+=dt;if(draw()){build();clock=0}}}
+    requestAnimationFrame(loop);
+  });
+}else $('.maze-note').remove();
+
+/* section switch: content slides in the same direction as the tab order */
+const order=navLinks.map(a=>a.getAttribute('href'));
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{
+  const id=a.getAttribute('href'),to=order.indexOf(id);if(still||to<0)return;
+  const from=order.indexOf(navLinks.find(l=>l.classList.contains('active'))?.getAttribute('href')),dir=to>from?1:-1;
+  $(id+'>.wrap').animate([{opacity:0,translate:`${dir*24}px 0`},{opacity:1,translate:'0 0'}],{duration:350,delay:60,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});
+}));
+
+/* success and error messages */
+let toastTimer;
+function toast(msg){const t=$('#toast');t.textContent=tr(msg);t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2500)}
+/* if a resume file is missing on the server, say so instead of opening an error page */
+if(location.protocol.startsWith('http'))$$('.resumes a').forEach(a=>fetch(a.href,{method:'HEAD'}).then(r=>{if(r.status===404)a.addEventListener('click',e=>{e.preventDefault();toast('This file is not available right now. Please email me.')})}).catch(()=>{}));
+addEventListener('click',e=>{if(!e.target.closest('.nav'))setMenu(false)});
+
+/* copy buttons */
+function copyBtn(text,label){
+  const b=document.createElement('button');b.type='button';b.className='copy';b.textContent='Copy';b.setAttribute('aria-label','Copy '+label);
+  b.onpointerdown=()=>b.classList.add('done');
+  b.onpointerleave=()=>{if(b.textContent===tr('Copy'))b.classList.remove('done')};
+  b.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(text)}catch(e){const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();ok=document.execCommand('copy');t.remove()}
+    b.textContent=tr(ok?'Copied':'Failed');toast(ok?'Copied to clipboard':'Could not copy. Please copy it manually.');b.classList.toggle('done',ok);clearTimeout(b.t);b.t=setTimeout(()=>{b.textContent=tr('Copy');b.classList.remove('done')},900)};
+  return b;
+}
+$('.hero-mail').append(copyBtn('codeblox.dev@gmail.com','email'));
+[['a.contact-card[href^="mailto:"]','codeblox.dev@gmail.com','email'],['a.contact-card.phone','+919356728673','phone number']].forEach(([q,t,l])=>{
+  const c=$(q),w=document.createElement('div');w.className='copy-wrap';c.before(w);w.append(c,copyBtn(t,l))});
+
+/* build meter: real stages from each project's status, not a score */
+$$('.project').forEach(p=>{
+  const spider=p.querySelector('h3').textContent==='Robotics Spider';
+  const m=document.createElement('div');m.className='meter';
+  m.innerHTML=`<span class="tube" aria-hidden="true"><i style="--fill:${spider?62.5:100}%"></i></span><span>${spider?'5 of 8 stages done':'Build complete'}</span>`;
+  p.querySelector('.project-kind').after(m);
+});
+
+/* micro-interactions */
+if(fine&&!still){
+  $$('.magnet,.contact-links>a,.copy-wrap').forEach(b=>{
+    b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left-r.width/2)*.12+'px');b.style.setProperty('--my',(e.clientY-r.top-r.height/2)*.18+'px')};
+    b.onpointerleave=()=>{b.style.removeProperty('--mx');b.style.removeProperty('--my')};
+  });
+  $$('.project').forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+}
+
+const texts=[];
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+ while(n=w.nextNode()){const k=n.nodeValue.replace(/\s+/g,' ').trim();if(T[k]&&!n.parentElement.closest('script,style,svg,#langList,#langBtn,#mazeState'))texts.push([n,k,n.nodeValue])}}
+const langBtn=$('#langBtn'),langList=$('#langList');
+const openLang=o=>{langList.hidden=!o;langBtn.setAttribute('aria-expanded',o)};
+function setLang(l){
+  lang=l;root.lang=l;
+  texts.forEach(([n,k,raw])=>n.nodeValue=l==='en'?raw:raw.replace(raw.trim(),()=>tr(k)));
+  $('#langNow').textContent=langList.querySelector(`[data-lang="${l}"]`).dataset.name;
+  $$('[data-lang]').forEach(b=>b.setAttribute('aria-current',b.dataset.lang===l));
+  try{localStorage.setItem('lang',l)}catch(e){}
+  requestAnimationFrame(refresh);
+}
+langBtn.onclick=()=>openLang(langList.hidden);
+langList.onclick=e=>{const b=e.target.closest('[data-lang]');if(b){setLang(b.dataset.lang);openLang(false);setMenu(false)}};
+addEventListener('click',e=>{if(!e.target.closest('.lang'))openLang(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')openLang(false)});
+setLang(lang);
+
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',refresh);
+addEventListener('load',refresh);
+if('ResizeObserver' in window)new ResizeObserver(refresh).observe(document.body);
+refresh();
+})();
+</script>
+</body>
+</html>
